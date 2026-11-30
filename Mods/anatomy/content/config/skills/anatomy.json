@@ -1,61 +1,61 @@
 {
-	"anatomy" : {
-		"name" : "Anatomy",
-		"gainChance" : {
-			"might" : 1,
-			"magic" : 1
-		},
-		"specialty" : [
-			"main"
-		],
-		"base" : {
-			"effects" : {
-				"main" : {
-					"type" : "DOUBLE_DAMAGE_CHANCE"
-				}
-			}
-		},
-		"basic" : {
-			"images" : {
-				"small" : "skills/anatomy/bsmall",
-				"medium" : "skills/anatomy/bmedium",
-				"large" : "skills/anatomy/blarge",
-				"scenarioBonus" : "skills/anatomy/blargebonus"
-			},
-			"description" : "{Basic Anatomy}\n\nAllows all units in your army to find weak points on enemy creatures, giving them a 5% chance to deal double damage.",
-			"effects" : {
-				"main" : {
-					"val" : 5
-				}
-			}
-		},
-		"advanced" : {
-			"images" : {
-				"small" : "skills/anatomy/asmall",
-				"medium" : "skills/anatomy/amedium",
-				"large" : "skills/anatomy/alarge",
-				"scenarioBonus" : "skills/anatomy/alargebonus"
-			},
-			"description" : "{Advanced Anatomy}\n\nAllows all units in your army to find weak points on enemy creatures, giving them a 10% chance to deal double damage.",
-			"effects" : {
-				"main" : {
-					"val" : 10
-				}
-			}
-		},
-		"expert" : {
-			"images" : {
-				"small" : "skills/anatomy/esmall",
-				"medium" : "skills/anatomy/emedium",
-				"large" : "skills/anatomy/elarge",
-				"scenarioBonus" : "skills/anatomy/elargebonus"
-			},
-			"description" : "{Expert Anatomy}\n\nAllows all units in your army to find weak points on enemy creatures, giving them a 15% chance to deal double damage.",
-			"effects" : {
-				"main" : {
-					"val" : 15
-				}
-			}
-		}
-	}
+  "anatomy": {
+    "name": "Anatomy",
+    "gainChance": {
+      "might": 1,
+      "magic": 1
+    },
+    "specialty": [
+      "main"
+    ],
+    "base": {
+      "effects": {
+        "main": {
+          "type": "DOUBLE_DAMAGE_CHANCE"
+        }
+      }
+    },
+    "basic": {
+      "images": {
+        "small": "skills/anatomy/bsmall",
+        "medium": "skills/anatomy/bmedium",
+        "large": "skills/anatomy/blarge",
+        "scenarioBonus": "skills/anatomy/blargebonus"
+      },
+      "description": "{Basic Anatomy}\n\nYour creatures have a 5% chance to deal double damage with an attack.",
+      "effects": {
+        "main": {
+          "val": 5
+        }
+      }
+    },
+    "advanced": {
+      "images": {
+        "small": "skills/anatomy/asmall",
+        "medium": "skills/anatomy/amedium",
+        "large": "skills/anatomy/alarge",
+        "scenarioBonus": "skills/anatomy/alargebonus"
+      },
+      "description": "{Advanced Anatomy}\n\nYour creatures have a 10% chance to deal double damage with an attack.",
+      "effects": {
+        "main": {
+          "val": 10
+        }
+      }
+    },
+    "expert": {
+      "images": {
+        "small": "skills/anatomy/esmall",
+        "medium": "skills/anatomy/emedium",
+        "large": "skills/anatomy/elarge",
+        "scenarioBonus": "skills/anatomy/elargebonus"
+      },
+      "description": "{Expert Anatomy}\n\nYour creatures have a 15% chance to deal double damage with an attack.",
+      "effects": {
+        "main": {
+          "val": 15
+        }
+      }
+    }
+  }
 }

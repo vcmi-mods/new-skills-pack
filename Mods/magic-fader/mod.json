@@ -1,56 +1,59 @@
 {
-	"name" : "Magic Fader",
-	"description" : "Blocks selected spells from being cast by the enemy hero during battle:<br>•&nbsp;Skill level determines which spells are blocked:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Basic</b>: blocks <b>level 5</b> spells<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Advanced</b>: blocks <b>level 4–5</b> spells<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Expert</b>: blocks <b>level 3–5</b> spells<br><br>•&nbsp;Random learning of this skill is extremely rare",
-	"version" : "2.0.0",
-	"author" : "avatar. Graphic: HotA Team (rejected material).",
-	"contact" : "",
-	"modType" : "Skills",
-	"compatibility" : {
-		"min" : "1.6.0"
-	},
-	"changelog" : {
-		"2.0.0" : [
-			"Magic fader reworked. Added sound, animation (from Ben Yan)"
-		],
-		"1.0.3" : [
-			"Added russian translation by Keloraen",
-			"Added polish translation by FallainBlack"
-		],
-		"1.0.2" : [
-			"Czech translation by George King"
-		],
-		"1.0.1" : [
-			"Added Chinese translation"
-		],
-		"1.0.0" : [
-			"Initial release"
-		]
-	},
-
-	"skills" : [
-		"config/magicFader.json"
-	],
-
-	"spells" : [
-		"config/blockBas.json",
-		"config/blockAdv.json",
-		"config/blockExp.json"
-	],
-
-	"chinese" : {
-		"name" : "法术抑制",
-		"description" : "在战斗中阻止敌方英雄施放特定法术：<br>•&nbsp;技能等级决定哪些法术会被阻止：<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>基础</b>：阻止<b>5级</b>法术<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>进阶</b>：阻止<b>4–5级</b>法术<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>专家</b>：阻止<b>3–5级</b>法术<br><br>•&nbsp;随机学习此技能的几率极低"
-	},
-	"czech" : {
-		"name" : "Antimagie",
-		"description" : "Blokuje sesílání vybraných kouzel nepřátelským hrdinou během bitvy:<br>•&nbsp;Úroveň dovednosti určuje, které kouzla nelze seslat:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Základní</b>: blokuje kouzla <b>5. úrovně</b><br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Lepší</b>: blokuje kouzla <b>4.–5. úrovně</b><br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Expertní</b>: blokuje kouzla <b>3.–5. úrovně</b><br><br>•&nbsp;Náhodné naučení této dovednosti je velmi vzácné"
-	},
-	"polish" : {
-		"name" : "Tłumienie magii",
-		"description" : "Blokuje rzucanie wybranych zaklęć przez wrogiego bohatera podczas bitwy:<br>•&nbsp;Poziom umiejętności decyduje, które zaklęcia zostaną zablokowane:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Podstawowy</b>: blokuje zaklęcia <b>poziomu 5</b><br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Zaawansowany</b>: blokuje zaklęcia <b>poziomów 4–5</b><br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Mistrzowski</b>: blokuje zaklęcia <b>poziomów 3–5</b><br><br>•&nbsp;Losowe nauczenie się tej umiejętności jest bardzo rzadkie"
-	},
-	"russian" : {
-		"name" : "Магическая завеса",
-		"description" : "Блокирует применение заклинаний вражеским героем во время боя:<br>•&nbsp;Уровень навыка определяет, какие заклинания будут заблокированы:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Базовый</b>: блокирует заклинания <b>5 уровня</b><br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Продвинутый</b>: блокирует заклинания <b>4–5 уровней</b><br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Экспертный</b>: блокирует заклинания <b>3–5 уровней</b><br><br>•&nbsp;Случайное изучение этого навыка крайне маловероятно"
-	}
+  "name": "Magic Fader",
+  "description": "<b>Basic</b>: At the start of battle, blocks enemy hero spells of level 5. Dispel removes the effect for the rest of the battle.<br><b>Advanced</b>: At the start of battle, blocks enemy hero spells of level 4–5. Dispel removes the effect for the rest of the battle.<br><b>Expert</b>: At the start of battle, blocks enemy hero spells of level 3–5. Dispel removes the effect for the rest of the battle.",
+  "version": "2.0.0",
+  "author": "avatar. Graphic: HotA Team (rejected material).",
+  "contact": "",
+  "modType": "Skills",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "changelog": {
+    "2.0.0": [
+      "Magic fader reworked. Added sound, animation (from Ben Yan)"
+    ],
+    "1.0.3": [
+      "Added russian translation by Keloraen",
+      "Added polish translation by FallainBlack"
+    ],
+    "1.0.2": [
+      "Czech translation by George King"
+    ],
+    "1.0.1": [
+      "Added Chinese translation"
+    ],
+    "1.0.0": [
+      "Initial release"
+    ]
+  },
+  "skills": [
+    "config/magicFader.json"
+  ],
+  "spells": [
+    "config/blockBas.json",
+    "config/blockAdv.json",
+    "config/blockExp.json"
+  ],
+  "chinese": {
+    "name": "法术抑制",
+    "description": "<b>初级</b>: 战斗开始时禁止敌方英雄施放5级法术。驱魔可移除此效果，直至战斗结束。<br><b>中级</b>: 战斗开始时禁止敌方英雄施放4–5级法术。驱魔可移除此效果，直至战斗结束。<br><b>高级</b>: 战斗开始时禁止敌方英雄施放3–5级法术。驱魔可移除此效果，直至战斗结束。"
+  },
+  "czech": {
+    "name": "Antimagie",
+    "description": "<b>Základní</b>: Na začátku bitvy zablokuje nepřátelskému hrdinovi kouzla úrovně 5. Rozptýlení magie odstraní účinek do konce bitvy.<br><b>Pokročilá</b>: Na začátku bitvy zablokuje nepřátelskému hrdinovi kouzla úrovně 4–5. Rozptýlení magie odstraní účinek do konce bitvy.<br><b>Expertní</b>: Na začátku bitvy zablokuje nepřátelskému hrdinovi kouzla úrovně 3–5. Rozptýlení magie odstraní účinek do konce bitvy."
+  },
+  "polish": {
+    "name": "Tłumienie magii",
+    "description": "<b>Podstawowy</b>: Na początku bitwy blokuje wrogiemu bohaterowi zaklęcia poziomu 5. Rozproszenie magii usuwa efekt do końca bitwy.<br><b>Zaawansowany</b>: Na początku bitwy blokuje wrogiemu bohaterowi zaklęcia poziomu 4–5. Rozproszenie magii usuwa efekt do końca bitwy.<br><b>Mistrzowski</b>: Na początku bitwy blokuje wrogiemu bohaterowi zaklęcia poziomu 3–5. Rozproszenie magii usuwa efekt do końca bitwy."
+  },
+  "russian": {
+    "name": "Магическая завеса",
+    "description": "<b>Базовый</b>: В начале боя блокирует вражескому герою заклинания уровня 5. Рассеивание снимает эффект до конца боя.<br><b>Продвинутый</b>: В начале боя блокирует вражескому герою заклинания уровня 4–5. Рассеивание снимает эффект до конца боя.<br><b>Экспертный</b>: В начале боя блокирует вражескому герою заклинания уровня 3–5. Рассеивание снимает эффект до конца боя."
+  },
+  "conflicts": [
+    "magic-fader"
+  ],
+  "softDepends": [
+    "magic-fader"
+  ]
 }

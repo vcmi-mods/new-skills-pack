@@ -1,39 +1,39 @@
 {
-	"name" : "Nimbleness",
-	"description" : "Allows your units to partially avoid enemy attacks, reducing their attack:<br>•&nbsp;Reduction: <b>5% / 10% / 15%</b> based on skill level<br>•&nbsp;Random learning of this skill is extremely rare<br><br>•&nbsp;Adds new heroes specializing in Nimbleness:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Ellaria</b> for Rampart<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Newt</b> for Fortress",
-	"author" : "FallainBlack",
-	"version" : "1.0.0",
-	"modType" : "Skills",
-	"contact" : "https://discord.gg/PDXDf8P8",
-	"changelog" : {
-		"1.0.0" : [
-			"Initial release"
-		]
-	},
-
-	"skills" : [
-		"config/skills/nimbleness.json"
-	],
-
-	"heroes" : [
-		"config/heroes/nspellaria.json",
-		"config/heroes/nspnewt.json"
-	],
-
-	"chinese" : {
-		"name" : "敏捷术",
-		"description" : "使你的单位能够部分规避敌人的攻击，从而降低敌人攻击力：<br>•&nbsp;降低：<b>5% / 10% / 15%</b>基于技能等级<br>•&nbsp;随机学会此技能的几率极低<br><br>•&nbsp;新增特长敏捷术的英雄：<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>埃拉莉亚</b>壁垒阵营<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>纽特</b>要塞阵营"
-	},
-	"czech" : {
-		"name" : "Obratnost",
-		"description" : "Umožňuje jednotkám částečně se vyhnout nepřátelským útokům, čímž snižují jeho útok o:<br>•&nbsp;<b>5% / 10% / 15%</b> dle úrovně dovednosti<br>•&nbsp;Náhodné naučení této dovednosti je velmi vzácné<br><br>•&nbsp;Přidává nové hrdiny se specializací na obratnost:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Ellaria</b> pro Baštu<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Newt</b> pro Pevnost"
-	},
-	"polish" : {
-		"name" : "Zwinność",
-		"description" : "Pozwala jednostkom częściowo unikać ataków wroga, zmniejszając jego atak:<br>•&nbsp;Zmniejszenie ataku: <b>5% / 10% / 15%</b> w zależności od poziomu umiejętności<br>•&nbsp;Losowe nauczenie się tej umiejętności jest bardzo rzadkie<br><br>•&nbsp;Dodaje nowych bohaterów ze specjalizacją w Zwinności:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Ellaria</b> dla Bastionu<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Newt</b> dla Twierdzy"
-	},
-	"russian" : {
-		"name" : "Проворство",
-		"description" : "Позволяет юнитам частично уклоняться от атак противника, снижая его атаку:<br>•&nbsp;Снижение атаки: <b>5% / 10% / 15%</b> в зависимости от уровня навыка<br>•&nbsp;Случайное изучение этого навыка крайне маловероятно<br><br>•&nbsp;Добавляет новых героев со специализацией в Проворстве:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Эллария</b> для Оплота<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Ньют</b> для Крепости"
-	}
+  "name": "Nimbleness",
+  "description": "<b>Basic</b>: Your creatures reduce the Attack of attacking enemies by 4%.<br><b>Advanced</b>: Your creatures reduce the Attack of attacking enemies by 8%.<br><b>Expert</b>: Your creatures reduce the Attack of attacking enemies by 12%.<br><br>Ellaria, Newt",
+  "author": "FallainBlack",
+  "version": "1.0.0",
+  "modType": "Skills",
+  "contact": "https://discord.gg/PDXDf8P8",
+  "changelog": {
+    "1.0.0": [
+      "Initial release"
+    ]
+  },
+  "skills": [
+    "config/skills/nimbleness.json"
+  ],
+  "heroes": [
+    "config/heroes/nspellaria.json",
+    "config/heroes/nspnewt.json"
+  ],
+  "chinese": {
+    "name": "敏捷术",
+    "description": "<b>初级</b>: 你的部队使攻击它们的敌方攻击力降低4%。<br><b>中级</b>: 你的部队使攻击它们的敌方攻击力降低8%。<br><b>高级</b>: 你的部队使攻击它们的敌方攻击力降低12%。<br><br>Ellaria, Newt"
+  },
+  "czech": {
+    "name": "Obratnost",
+    "description": "<b>Základní</b>: Tvé jednotky snižují útok útočících nepřátel o 4%.<br><b>Pokročilá</b>: Tvé jednotky snižují útok útočících nepřátel o 8%.<br><b>Expertní</b>: Tvé jednotky snižují útok útočících nepřátel o 12%.<br><br>Ellaria, Newt"
+  },
+  "polish": {
+    "name": "Zwinność",
+    "description": "<b>Podstawowy</b>: Twoje jednostki obniżają atak atakujących je wrogów o 4%.<br><b>Zaawansowany</b>: Twoje jednostki obniżają atak atakujących je wrogów o 8%.<br><b>Mistrzowski</b>: Twoje jednostki obniżają atak atakujących je wrogów o 12%.<br><br>Ellaria, Newt"
+  },
+  "russian": {
+    "name": "Проворство",
+    "description": "<b>Базовый</b>: Ваши существа снижают атаку атакующих их врагов на 4%.<br><b>Продвинутый</b>: Ваши существа снижают атаку атакующих их врагов на 8%.<br><b>Экспертный</b>: Ваши существа снижают атаку атакующих их врагов на 12%.<br><br>Ellaria, Newt"
+  },
+  "compatibility": {
+    "min": "1.8.0"
+  }
 }

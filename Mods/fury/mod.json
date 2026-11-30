@@ -1,38 +1,45 @@
 {
-	"name" : "Fury",
-	"description" : "Battle Fury increases the number of enemies killed by your units:<br>•&nbsp;Increase: <b>5% / 10% / 15%</b> based on skill level<br>•&nbsp;Random learning of this skill is extremely rare<br><br>•&nbsp;Adds new heroes specializing in Fury:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Ex</b> for Inferno<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Aldarion</b> for Dungeon",
-	"author" : "FallainBlack",
-	"version" : "1.0.0",
-	"modType" : "Skills",
-	"contact" : "https://discord.gg/PDXDf8P8",
-	"changelog" : {
-		"1.0.0" : [
-			"Initial release"
-		]
-	},
-
-	"skills" : [
-		"config/skills/fury.json"
-	],
-
-	"heroes" : [
-		"config/heroes/nspex.json",
-		"config/heroes/nspaldarion.json"
-	],
-	"chinese" : {
-		"name" : "狂暴术",
-		"description" : "战斗狂暴增加你的单位击杀敌人的数量：<br>•&nbsp;增加：<b>5% / 10% / 15%</b>基于技能等级<br>•&nbsp;随机学会此技能的几率极低<br><br>•&nbsp;新增特长狂暴术的英雄：<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>埃克丝</b>地狱阵营<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>奥尔达里昂</b>地下城阵营"
-	},
-	"czech" : {
-		"name" : "Zuřivost",
-		"description" : "Bitevní zuřivost zvyšuje počet nepřátel zabitých tvými jednotkami:<br>•&nbsp;Navýšení: <b>5% / 10% / 15%</b> dle úrovně dovednosti<br>•&nbsp;Náhodné naučení této dovednosti je velmi vzácné<br><br>•&nbsp;Přidává nové hrdiny se specializací na zuřivost:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Ex</b> pro Inferno<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Aldarion</b> pro Kobku"
-	},
-	"polish" : {
-		"name" : "Furia",
-		"description" : "Furia bitewna zwiększa liczbę wrogów zabitych przez twoje jednostki:<br>•&nbsp;Zwiększenie: <b>5% / 10% / 15%</b> w zależności od poziomu umiejętności<br>•&nbsp;Losowe nauczenie się tej umiejętności jest bardzo rzadkie<br><br>•&nbsp;Dodaje nowych bohaterów ze specjalizacją w Furii:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Ex</b> dla Inferna<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Aldarion</b> dla Lochów"
-	},
-	"russian" : {
-		"name" : "Ярость",
-		"description" : "Боевая ярость увеличивает количество врагов, убитых вашими отрядами:<br>•&nbsp;Увеличение: <b>5% / 10% / 15%</b> в зависимости от уровня навыка<br>•&nbsp;Случайное изучение этого навыка крайне маловероятно<br><br>•&nbsp;Добавляет новых героев со специализацией в Ярости:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Экс</b> для Инферно<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Алдарион</b> для Подземелья"
-	}
+  "name": "Fury",
+  "description": "<b>Basic</b>: After an attack, additional hostile creatures perish: 5% of the creatures killed by that attack, rounded down. Invincible targets are protected.<br><b>Advanced</b>: After an attack, additional hostile creatures perish: 8% of the creatures killed by that attack, rounded down. Invincible targets are protected.<br><b>Expert</b>: After an attack, additional hostile creatures perish: 12% of the creatures killed by that attack, rounded down. Invincible targets are protected.<br><br>Ex, Aldarion",
+  "author": "FallainBlack",
+  "version": "1.0.0",
+  "modType": "Skills",
+  "contact": "https://discord.gg/PDXDf8P8",
+  "changelog": {
+    "1.0.0": [
+      "Initial release"
+    ]
+  },
+  "skills": [
+    "config/skills/fury.json"
+  ],
+  "heroes": [
+    "config/heroes/nspex.json",
+    "config/heroes/nspaldarion.json"
+  ],
+  "chinese": {
+    "name": "狂暴术",
+    "description": "<b>初级</b>: 攻击后额外消灭敌方生物，数量为此次攻击击杀数的5%（向下取整）。无敌目标不受此效果影响。<br><b>中级</b>: 攻击后额外消灭敌方生物，数量为此次攻击击杀数的8%（向下取整）。无敌目标不受此效果影响。<br><b>高级</b>: 攻击后额外消灭敌方生物，数量为此次攻击击杀数的12%（向下取整）。无敌目标不受此效果影响。<br><br>Ex, Aldarion"
+  },
+  "czech": {
+    "name": "Zuřivost",
+    "description": "<b>Základní</b>: Po útoku zahyne dalších nepřátelských tvorů: 5% z počtu tvorů zabitých tímto útokem, zaokrouhleno dolů. Nezranitelné cíle jsou chráněny.<br><b>Pokročilá</b>: Po útoku zahyne dalších nepřátelských tvorů: 8% z počtu tvorů zabitých tímto útokem, zaokrouhleno dolů. Nezranitelné cíle jsou chráněny.<br><b>Expertní</b>: Po útoku zahyne dalších nepřátelských tvorů: 12% z počtu tvorů zabitých tímto útokem, zaokrouhleno dolů. Nezranitelné cíle jsou chráněny.<br><br>Ex, Aldarion"
+  },
+  "polish": {
+    "name": "Furia",
+    "description": "<b>Podstawowy</b>: Po ataku giną dodatkowe wrogie stworzenia: 5% liczby stworzeń zabitych tym atakiem, po zaokrągleniu w dół. Niezniszczalne cele są chronione.<br><b>Zaawansowany</b>: Po ataku giną dodatkowe wrogie stworzenia: 8% liczby stworzeń zabitych tym atakiem, po zaokrągleniu w dół. Niezniszczalne cele są chronione.<br><b>Mistrzowski</b>: Po ataku giną dodatkowe wrogie stworzenia: 12% liczby stworzeń zabitych tym atakiem, po zaokrągleniu w dół. Niezniszczalne cele są chronione.<br><br>Ex, Aldarion"
+  },
+  "russian": {
+    "name": "Ярость",
+    "description": "<b>Базовый</b>: После атаки дополнительно погибают вражеские существа: 5% от числа убитых этой атакой, с округлением вниз. Неуязвимые цели защищены.<br><b>Продвинутый</b>: После атаки дополнительно погибают вражеские существа: 8% от числа убитых этой атакой, с округлением вниз. Неуязвимые цели защищены.<br><b>Экспертный</b>: После атаки дополнительно погибают вражеские существа: 12% от числа убитых этой атакой, с округлением вниз. Неуязвимые цели защищены.<br><br>Ex, Aldarion"
+  },
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "bonuses": [
+    "config/bonuses.json"
+  ],
+  "scripts": [
+    "config/scripts.json"
+  ]
 }

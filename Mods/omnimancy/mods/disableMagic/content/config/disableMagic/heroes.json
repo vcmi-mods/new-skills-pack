@@ -1,110 +1,120 @@
 {
-	"core:labetha" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-			{
-				"skill" : "omnimancy",
-				"level" : "basic"
-			}
-		]
-	},
-	"core:grindan" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-			{
-				"skill" : "omnimancy",
-				"level" : "basic"
-			}
-		]
-	},
-	"core:adrienne" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-			{
-				"skill" : "omnimancy",
-				"level" : "basic"
-			}
-		]
-	},
-	"core:inteus" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-			{
-				"skill" : "omnimancy",
-				"level" : "basic"
-			}
-		]
-	},
-	"core:luna" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-			{
-				"skill" : "omnimancy",
-				"level" : "basic"
-			}
-		]
-	},
-	"core:brissa" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-			{
-				"skill" : "omnimancy",
-				"level" : "basic"
-			}
-		]
-	},
-	"core:aenain" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-			{
-				"skill" : "omnimancy",
-				"level" : "basic"
-			}
-		]
-	},
-	"core:ciele" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-			{
-				"skill" : "omnimancy",
-				"level" : "basic"
-			}
-		]
-	},
-	"core:gelare" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-			{
-				"skill" : "omnimancy",
-				"level" : "basic"
-			}
-		]
-	}
+  "core:labetha": {
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "omnimancy",
+        "level": "basic"
+      }
+    ]
+  },
+  "core:grindan": {
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "omnimancy",
+        "level": "basic"
+      }
+    ]
+  },
+  "core:adrienne": {
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "omnimancy",
+        "level": "basic"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "nspPreserveFireMastery": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:fire",
+          "val": 3,
+          "valueType": "INDEPENDENT_MAX"
+        }
+      }
+    }
+  },
+  "core:inteus": {
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "omnimancy",
+        "level": "basic"
+      }
+    ]
+  },
+  "core:luna": {
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "omnimancy",
+        "level": "basic"
+      }
+    ]
+  },
+  "core:brissa": {
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "omnimancy",
+        "level": "basic"
+      }
+    ]
+  },
+  "core:aenain": {
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "omnimancy",
+        "level": "basic"
+      }
+    ]
+  },
+  "core:ciele": {
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "omnimancy",
+        "level": "basic"
+      }
+    ]
+  },
+  "core:gelare": {
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "omnimancy",
+        "level": "basic"
+      }
+    ]
+  }
 }

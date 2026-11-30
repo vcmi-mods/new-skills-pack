@@ -1,27 +1,43 @@
 {
-	"name" : "Trapmaster",
-	"description" : "Adds a new secondary skill: Trap Master. At the start of combat, it places spike pits and bear traps.",
-	"author" : "Dark Imagine",
-	"modType" : "Skills",
-	"version" : "1.0",
-	"russian" : {
-		"name" : "Навык: Мастер Ловушек",
-		"description" : "Добавляет новый навык - Мастер Ловушек, в начале боя создает ловушки с шипами и капканы"
-	},
-	"czech" : {
-		"name" : "Mistr pastí",
-		"description" : "Přidává novou vedlejší dovednost – Mistr pastí. Na začátku boje vytváří jámy s bodci a medvědí pasti."
-	},
-	"skills" : [
-		"config/skills/TrapMaster.json"
-	],
-	"spells" : [
-		"config/spells/quicktrap.json",
-		"config/spells/spikepit.json",
-		"config/spells/spiketrigger.json"
-	],
-	"polish" : {
-		"name" : "Mistrz pułapek",
-		"description" : "Dodaje nową umiejętność drugorzędną: Mistrz pułapek. Na początku walki rozstawia kolczaste pułapki i pułapki na niedźwiedzie."
-	}
+  "name": "Trapmaster",
+  "description": "<b>Basic</b>: At the start of battle, places up to 4 hidden Spike Pits, with spell power 2. Spike Pits deal damage; Quick Traps also stop movement.<br><b>Advanced</b>: At the start of battle, places up to 6 hidden Spike Pits and 3 hidden Quick Traps, with spell power 5. Spike Pits deal damage; Quick Traps also stop movement.<br><b>Expert</b>: At the start of battle, places up to 8 hidden Spike Pits and 4 hidden Quick Traps, with spell power 10. Spike Pits deal damage; Quick Traps also stop movement.",
+  "author": "Dark Imagine",
+  "modType": "Skills",
+  "version": "1.0",
+  "russian": {
+    "name": "Навык: Мастер Ловушек",
+    "description": "<b>Базовый</b>: В начале боя размещает до 4 скрытых ям с шипами с силой заклинания 2. Ямы наносят урон; быстрые ловушки также останавливают движение.<br><b>Продвинутый</b>: В начале боя размещает до 6 скрытых ям с шипами и 3 скрытых быстрых ловушек с силой заклинания 5. Ямы наносят урон; быстрые ловушки также останавливают движение.<br><b>Экспертный</b>: В начале боя размещает до 8 скрытых ям с шипами и 4 скрытых быстрых ловушек с силой заклинания 10. Ямы наносят урон; быстрые ловушки также останавливают движение."
+  },
+  "czech": {
+    "name": "Mistr pastí",
+    "description": "<b>Základní</b>: Na začátku bitvy rozmístí až 4 skrytých pastí s hroty se silou kouzla 2. Pasti s hroty způsobují poškození; rychlé pasti navíc zastavují pohyb.<br><b>Pokročilá</b>: Na začátku bitvy rozmístí až 6 skrytých pastí s hroty a 3 skrytých rychlých pastí se silou kouzla 5. Pasti s hroty způsobují poškození; rychlé pasti navíc zastavují pohyb.<br><b>Expertní</b>: Na začátku bitvy rozmístí až 8 skrytých pastí s hroty a 4 skrytých rychlých pastí se silou kouzla 10. Pasti s hroty způsobují poškození; rychlé pasti navíc zastavují pohyb."
+  },
+  "skills": [
+    "config/skills/TrapMaster.json"
+  ],
+  "spells": [
+    "config/spells/quicktrap.json",
+    "config/spells/spikepit.json",
+    "config/spells/spiketrigger.json"
+  ],
+  "polish": {
+    "name": "Mistrz pułapek",
+    "description": "<b>Podstawowy</b>: Na początku bitwy rozstawia do 4 ukrytych kolczastych pułapek, o mocy zaklęcia 2. Kolczaste pułapki zadają obrażenia; sidła dodatkowo zatrzymują ruch.<br><b>Zaawansowany</b>: Na początku bitwy rozstawia do 6 ukrytych kolczastych pułapek i 3 ukrytych sideł, o mocy zaklęcia 5. Kolczaste pułapki zadają obrażenia; sidła dodatkowo zatrzymują ruch.<br><b>Mistrzowski</b>: Na początku bitwy rozstawia do 8 ukrytych kolczastych pułapek i 4 ukrytych sideł, o mocy zaklęcia 10. Kolczaste pułapki zadają obrażenia; sidła dodatkowo zatrzymują ruch."
+  },
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "scripts": [
+    "config/scripts.json"
+  ],
+  "conflicts": [
+    "graphics-balance-music.new-content.skill-trapmaster-mod"
+  ],
+  "softDepends": [
+    "graphics-balance-music.new-content.skill-trapmaster-mod"
+  ],
+  "chinese": {
+    "description": "<b>初级</b>: 战斗开始时布置最多4个隐藏尖刺陷阱，法术力量为2。尖刺陷阱造成伤害；快速陷阱还会阻止移动。<br><b>中级</b>: 战斗开始时布置最多6个隐藏尖刺陷阱和3个隐藏快速陷阱，法术力量为5。尖刺陷阱造成伤害；快速陷阱还会阻止移动。<br><b>高级</b>: 战斗开始时布置最多8个隐藏尖刺陷阱和4个隐藏快速陷阱，法术力量为10。尖刺陷阱造成伤害；快速陷阱还会阻止移动。",
+    "name": "陷阱大师"
+  }
 }
