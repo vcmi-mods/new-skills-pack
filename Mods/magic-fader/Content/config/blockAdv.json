@@ -1,65 +1,65 @@
 {
-  "blockAdv": {
-    "type": "ability",
-    "name": "Magic Fader",
-    "school": {
-      "air": true,
-      "earth": false,
-      "fire": false,
-      "water": false
-    },
-    "animation": {
-      "affect": [
-        "spells/magicBook.def"
-      ]
-    },
-    "sounds": {
-      "cast": "fader.wav"
-    },
-    "level": 1,
-    "power": 1,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "flags": {
-      "negative": true,
-      "special": true
-    },
-    "graphics": {
-      "iconBook": "spells/spell.png",
-      "iconScroll": "spells/scroll.png",
-      "iconScenarioBonus": "spells/null.png",
-      "iconEffect": "spells/null.png"
-    },
-    "targetType": "NO_TARGET",
-    "levels": {
-      "base": {
-        "description": "{Magic Fader}\n\nAt the start of battle, blocks enemy hero spells of level 4–5. Dispel removes the effect for the rest of the battle.",
-        "power": 1,
-        "range": "X",
-        "cost": 0,
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "magicBlock": {
-            "type": "core:timed",
-            "bonus": {
-              "magicBlock": {
-                "type": "BLOCK_MAGIC_ABOVE",
-                "val": 3,
-                "valueType": "INDEPENDENT_MIN",
-                "propagator": "HERO",
-                "duration": "ONE_BATTLE"
-              }
-            },
-            "cumulative": false
-          }
-        }
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    }
-  }
+	"blockAdv" : {
+		"type" : "ability",
+		"name" : "Magic Fader",
+		"school" : {
+			"air" : true,
+			"earth" : false,
+			"fire" : false,
+			"water" : false
+		},
+		"animation" : {
+			"affect" : [
+				"spells/magicBook.def"
+			]
+		},
+		"sounds" : {
+			"cast" : "fader.wav"
+		},
+		"level" : 1,
+		"power" : 1,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"flags" : {
+			"negative" : true,
+			"special" : true
+		},
+		"graphics" : {
+			"iconBook" : "spells/spell.png",
+			"iconScroll" : "spells/scroll.png",
+			"iconScenarioBonus" : "spells/null.png",
+			"iconEffect" : "spells/null.png"
+		},
+		"targetType" : "NO_TARGET",
+		"levels" : {
+			"base" : {
+				"description" : "{Magic Fader}\n\nAt the start of battle, blocks enemy hero spells of level 4–5. Dispel removes the effect for the rest of the battle.",
+				"power" : 1,
+				"range" : "X",
+				"cost" : 0,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"magicBlock" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"magicBlock" : {
+								"type" : "BLOCK_MAGIC_ABOVE",
+								"val" : 3,
+								"valueType" : "INDEPENDENT_MIN",
+								"propagator" : "HERO",
+								"duration" : "ONE_BATTLE"
+							}
+						},
+						"cumulative" : false
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		}
+	}
 }

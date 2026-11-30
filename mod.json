@@ -1,84 +1,84 @@
 {
-  "name": "New Skills Pack",
-  "description": "Adds seven secondary skills and eight specialists. Includes optional balance and compatibility submods.<br><br><b>Anatomy</b> • <b>Fury</b> • <b>Impact</b> • <b>Magic Fader</b> • <b>Nimbleness</b> • <b>Omnimancy</b> • <b>Trap Master</b>",
-  "author": "FallainBlack (Fury, Anatomy, Impact, Nimbleness), avatar (Magic fader)",
-  "version": "1.1.0",
-  "modType": "Skills",
-  "contact": "https://discord.gg/PDXDf8P8",
-  "changelog": {
-    "1.1.0": [
-      "Balance review: Anatomy 5/10/15%, Fury 5/8/12%, Impact 3/6/9%, Nimbleness 4/8/12%; slower, skill-dependent hero specialties.",
-      "Academic Omnimancy: mastery of four classic schools requires Wisdom, Scholar and Intelligence; optional school replacement preserves Adrienne’s fire mastery.",
-      "Trap Master: up to 4/9/12 traps; opening spell mastery follows skill mastery. Magic Fader remains dispellable.",
-      "Fury respects hostility and invincibility, with localized battle log. Updated descriptions and translations.",
-      "Optional TGE, ICH and Tabis compatibility submods; duplicate skill safeguards; VCMI 1.8 schema fixes."
-    ],
-	"1.0.9" : [
+	"name" : "New Skills Pack",
+	"description" : "Adds seven secondary skills and eight specialists. Includes optional balance and compatibility submods.<br><br><b>Anatomy</b> • <b>Fury</b> • <b>Impact</b> • <b>Magic Fader</b> • <b>Nimbleness</b> • <b>Omnimancy</b> • <b>Trap Master</b>",
+	"author" : "FallainBlack (Fury, Anatomy, Impact, Nimbleness), avatar (Magic fader)",
+	"version" : "1.1.0",
+	"modType" : "Skills",
+	"contact" : "https://discord.gg/PDXDf8P8",
+	"changelog" : {
+		"1.1.0" : [
+			"Balance review: Anatomy 5/10/15%, Fury 5/8/12%, Impact 3/6/9%, Nimbleness 4/8/12%; slower, skill-dependent hero specialties.",
+			"Academic Omnimancy: mastery of four classic schools requires Wisdom, Scholar and Intelligence; optional school replacement preserves Adrienne’s fire mastery.",
+			"Trap Master: up to 4/9/12 traps; opening spell mastery follows skill mastery. Magic Fader remains dispellable.",
+			"Fury respects hostility and invincibility, with localized battle log. Updated descriptions and translations.",
+			"Optional TGE, ICH and Tabis compatibility submods; duplicate skill safeguards; VCMI 1.8 schema fixes."
+		],
+		"1.0.9" : [
 			"Updated to VCMI 1.8 format"
-	],	
-    "1.0.8": [
-      "Technical spells from Trapmaster skill now don't appear in spellbok (intended behaviour)."
-    ],
-    "1.0.7": [
-      "Added Czech translation by George King",
-      "Improved all descriptions"
-    ],
-    "1.0.6": [
-      "Added russian translation"
-    ],
-    "1.0.5": [
-      "Fixed console warnings"
-    ],
-    "1.0.4": [
-      "magic fader update"
-    ],
-    "1.0.3": [
-      "magic fader fix"
-    ],
-    "1.0.2": [
-      "bug fix, new content, translation fix"
-    ],
-    "1.0.1": [
-      "Change of file structure, minor fix, Polish translation added"
-    ],
-    "1.0.0": [
-      "Initial release"
-    ]
-  },
-  "chinese": {
-    "name": "新技能包",
-    "description": "添加七个辅助技能和八名专长英雄，包含可选的平衡与兼容模块。<br><br><b>解剖学</b> • <b>狂暴术</b> • <b>冲击术</b> • <b>法术抑制</b> • <b>敏捷术</b> • <b>全知魔法</b> • <b>陷阱大师</b>",
-    "translations": [
-      "translation/chinese.json"
-    ]
-  },
-  "czech": {
-    "name": "Balíček nových schopností",
-    "description": "Přidává sedm vedlejších dovedností a osm specialistů. Obsahuje volitelné úpravy vyvážení a kompatibility.<br><br><b>Anatomie</b> • <b>Zuřivost</b> • <b>Údernost</b> • <b>Antimagie</b> • <b>Obratnost</b> • <b>Omnimancie</b> • <b>Mistr pastí</b>",
-    "translations": [
-      "translation/czech.json"
-    ]
-  },
-  "polish": {
-    "name": "Paczka nowych umiejętności",
-    "description": "Dodaje siedem umiejętności drugorzędowych i ośmiu specjalistów. Zawiera opcjonalne submody balansowe i kompatybilności.<br><br><b>Anatomia</b> • <b>Furia</b> • <b>Uderzenie</b> • <b>Tłumienie Magii</b> • <b>Zwinność</b> • <b>Omnimancja</b> • <b>Mistrz pułapek</b>",
-    "translations": [
-      "translation/polish.json"
-    ]
-  },
-  "russian": {
-    "name": "Набор новых Навыков",
-    "description": "Добавляет семь вторичных навыков и восемь специалистов. Включает дополнительные модули баланса и совместимости.<br><br><b>Анатомия</b> • <b>Ярость</b> • <b>Натиск</b> • <b>Магическая Завеса</b> • <b>Проворство</b> • <b>Омнимантия</b> • <b>Мастер Ловушек</b>",
-    "translations": [
-      "translation/russian.json"
-    ]
-  },
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "english": {
-    "translations": [
-      "translation/english.json"
-    ]
-  }
+		],
+		"1.0.8" : [
+			"Technical spells from Trapmaster skill now don't appear in spellbok (intended behaviour)."
+		],
+		"1.0.7" : [
+			"Added Czech translation by George King",
+			"Improved all descriptions"
+		],
+		"1.0.6" : [
+			"Added russian translation"
+		],
+		"1.0.5" : [
+			"Fixed console warnings"
+		],
+		"1.0.4" : [
+			"magic fader update"
+		],
+		"1.0.3" : [
+			"magic fader fix"
+		],
+		"1.0.2" : [
+			"bug fix, new content, translation fix"
+		],
+		"1.0.1" : [
+			"Change of file structure, minor fix, Polish translation added"
+		],
+		"1.0.0" : [
+			"Initial release"
+		]
+	},
+	"chinese" : {
+		"name" : "新技能包",
+		"description" : "添加七个辅助技能和八名专长英雄，包含可选的平衡与兼容模块。<br><br><b>解剖学</b> • <b>狂暴术</b> • <b>冲击术</b> • <b>法术抑制</b> • <b>敏捷术</b> • <b>全知魔法</b> • <b>陷阱大师</b>",
+		"translations" : [
+			"translation/chinese.json"
+		]
+	},
+	"czech" : {
+		"name" : "Balíček nových schopností",
+		"description" : "Přidává sedm vedlejších dovedností a osm specialistů. Obsahuje volitelné úpravy vyvážení a kompatibility.<br><br><b>Anatomie</b> • <b>Zuřivost</b> • <b>Údernost</b> • <b>Antimagie</b> • <b>Obratnost</b> • <b>Omnimancie</b> • <b>Mistr pastí</b>",
+		"translations" : [
+			"translation/czech.json"
+		]
+	},
+	"polish" : {
+		"name" : "Paczka nowych umiejętności",
+		"description" : "Dodaje siedem umiejętności drugorzędowych i ośmiu specjalistów. Zawiera opcjonalne submody balansowe i kompatybilności.<br><br><b>Anatomia</b> • <b>Furia</b> • <b>Uderzenie</b> • <b>Tłumienie Magii</b> • <b>Zwinność</b> • <b>Omnimancja</b> • <b>Mistrz pułapek</b>",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"russian" : {
+		"name" : "Набор новых Навыков",
+		"description" : "Добавляет семь вторичных навыков и восемь специалистов. Включает дополнительные модули баланса и совместимости.<br><br><b>Анатомия</b> • <b>Ярость</b> • <b>Натиск</b> • <b>Магическая Завеса</b> • <b>Проворство</b> • <b>Омнимантия</b> • <b>Мастер Ловушек</b>",
+		"translations" : [
+			"translation/russian.json"
+		]
+	},
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	}
 }

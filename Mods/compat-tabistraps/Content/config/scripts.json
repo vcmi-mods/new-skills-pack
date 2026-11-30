@@ -1,9 +1,9 @@
 {
-  "core:damage": {
-    "patches": {
-      "appendItems": [
-        "patches/nspTabisTrapReduction"
-      ]
-    }
-  }
+	"core:damage" : {
+		"patches" : {
+			"appendItems" : [
+				"patches/nspTabisTrapReduction"
+			]
+		}
+	}
 }

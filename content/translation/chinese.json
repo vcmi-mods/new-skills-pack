@@ -93,5 +93,13 @@
 	"mod.omnimancy.name": "全知魔法",
 	"mod.omnimancy.description": "允许以更低的法力消耗施放所有派系法术，同时增强法术威力：<br>•&nbsp;<b>初级</b>：降低法力消耗<br>•&nbsp;<b>中级</b>：降低法力消耗并增强法术效果<br>•&nbsp;<b>高级</b>：法力消耗最小，效果最大化<br><br>•&nbsp;替代火系、水系、气系、土系魔法<br>•&nbsp;掌握这四系魔法作为起始技能的英雄改为掌握全知魔法<br><br>•&nbsp;元素城大学现在提供学习能力，智力，魔力和学术",
 	"mod.omnimancy.disablemagic.name": "禁用单一魔法技能",
-	"mod.omnimancy.disablemagic.description": "禁用火系，水系，气系和土系魔法"
+	"mod.omnimancy.disablemagic.description": "禁用火系，水系，气系和土系魔法",
+	"mod.compat-ich.name": "可选平衡：Immortal Cultivation Heroes",
+	"mod.compat-ich.description": "限制Master of Combat与解剖学、冲击术、敏捷术的重叠加成。默认关闭。",
+	"mod.compat-tabistraps.name": "可选兼容：Tabis的陷阱防护",
+	"mod.compat-tabistraps.description": "将Tabis现有防护扩展至尖刺陷阱和快速陷阱。隐藏陷阱无法清除。默认关闭。",
+	"mod.compat-tge.name": "可选平衡：The Great Expansion",
+	"mod.compat-tge.description": "限制冲击术与Enchant Weapons、敏捷术与Blade Bane的重叠加成。默认关闭。",
+	"mod.trapmaster.name": "陷阱大师",
+	"mod.trapmaster.description": "<b>初级</b>: 战斗开始时布置最多4个隐藏尖刺陷阱，法术力量为2。尖刺陷阱造成伤害；快速陷阱还会阻止移动。<br><b>中级</b>: 战斗开始时布置最多6个隐藏尖刺陷阱和3个隐藏快速陷阱，法术力量为5。尖刺陷阱造成伤害；快速陷阱还会阻止移动。<br><b>高级</b>: 战斗开始时布置最多8个隐藏尖刺陷阱和4个隐藏快速陷阱，法术力量为10。尖刺陷阱造成伤害；快速陷阱还会阻止移动。"
 }

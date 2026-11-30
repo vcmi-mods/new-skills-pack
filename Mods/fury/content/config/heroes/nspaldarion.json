@@ -1,74 +1,74 @@
 {
-  "nspaldarion": {
-    "class": "warlock",
-    "female": false,
-    "images": {
-      "specialtySmall": "skills/fury/bsmall",
-      "specialtyLarge": "skills/fury/bmedium",
-      "large": "heroes/nspaldarion/nspaldarionl",
-      "small": "heroes/nspaldarion/nspaldarions"
-    },
-    "army": [
-      {
-        "creature": "troglodyte",
-        "max": 20,
-        "min": 20
-      },
-      {
-        "creature": "harpy",
-        "max": 5,
-        "min": 5
-      },
-      {
-        "creature": "harpy",
-        "max": 5,
-        "min": 5
-      }
-    ],
-    "skills": [
-      {
-        "skill": "fury",
-        "level": "basic"
-      },
-      {
-        "skill": "learning",
-        "level": "basic"
-      }
-    ],
-    "specialty": {
-      "bonuses": {
-        "fury": {
-          "targetSourceType": "SECONDARY_SKILL",
-          "type": "new-skills-pack.fury:FURY_KILL_PERCENT",
-          "val": 0,
-          "valueType": "ADDITIVE_VALUE",
-          "updater": {
-            "type": "GROWS_WITH_LEVEL",
-            "valPer20": 20,
-            "stepSize": 5
-          },
-          "limiters": [
-            {
-              "type": "HAS_ANOTHER_BONUS_LIMITER",
-              "bonusType": "new-skills-pack.fury:FURY_KILL_PERCENT",
-              "bonusSourceType": "SECONDARY_SKILL",
-              "bonusSourceID": "new-skills-pack.fury:fury"
-            }
-          ]
-        }
-      }
-    },
-    "spellbook": [
-      "berserk"
-    ],
-    "texts": {
-      "name": "Aldarion",
-      "biography": "Aldarion the Furious, always wanted to become a warlock, but He didn't have the talent for it at first, which made him furious. His early attempts to become an warlock led to many accidents, causing his rage to grow.... He is the furiousst known warlock in all of Nighon.",
-      "specialty": {
-        "tooltip": "Secondary skill bonus: Fury",
-        "name": "Fury",
-        "description": "While the corresponding secondary skill is learned, increases its effect by 1 percentage point per 5 hero levels."
-      }
-    }
-  }
+	"nspaldarion" : {
+		"class" : "warlock",
+		"female" : false,
+		"images" : {
+			"specialtySmall" : "skills/fury/bsmall",
+			"specialtyLarge" : "skills/fury/bmedium",
+			"large" : "heroes/nspaldarion/nspaldarionl",
+			"small" : "heroes/nspaldarion/nspaldarions"
+		},
+		"army" : [
+			{
+				"creature" : "troglodyte",
+				"max" : 20,
+				"min" : 20
+			},
+			{
+				"creature" : "harpy",
+				"max" : 5,
+				"min" : 5
+			},
+			{
+				"creature" : "harpy",
+				"max" : 5,
+				"min" : 5
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "fury",
+				"level" : "basic"
+			},
+			{
+				"skill" : "learning",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"fury" : {
+					"targetSourceType" : "SECONDARY_SKILL",
+					"type" : "new-skills-pack.fury:FURY_KILL_PERCENT",
+					"val" : 0,
+					"valueType" : "ADDITIVE_VALUE",
+					"updater" : {
+						"type" : "GROWS_WITH_LEVEL",
+						"valPer20" : 20,
+						"stepSize" : 5
+					},
+					"limiters" : [
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "new-skills-pack.fury:FURY_KILL_PERCENT",
+							"bonusSourceType" : "SECONDARY_SKILL",
+							"bonusSourceID" : "new-skills-pack.fury:fury"
+						}
+					]
+				}
+			}
+		},
+		"spellbook" : [
+			"berserk"
+		],
+		"texts" : {
+			"name" : "Aldarion",
+			"biography" : "Aldarion the Furious, always wanted to become a warlock, but He didn't have the talent for it at first, which made him furious. His early attempts to become an warlock led to many accidents, causing his rage to grow.... He is the furiousst known warlock in all of Nighon.",
+			"specialty" : {
+				"tooltip" : "Secondary skill bonus: Fury",
+				"name" : "Fury",
+				"description" : "While the corresponding secondary skill is learned, increases its effect by 1 percentage point per 5 hero levels."
+			}
+		}
+	}
 }

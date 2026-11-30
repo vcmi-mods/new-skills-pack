@@ -1,13 +1,13 @@
 {
-  "furyCasualties": {
-    "implements": "combatEvent",
-    "script": "newskills/fury",
-    "patches": [],
-    "priority": 400,
-    "schema": {
-      "properties": {},
-      "additionalProperties": false
-    },
-    "description": ""
-  }
+	"furyCasualties" : {
+		"implements" : "combatEvent",
+		"script" : "newskills/fury",
+		"patches" : [],
+		"priority" : 400,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	}
 }

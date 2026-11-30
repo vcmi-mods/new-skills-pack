@@ -1,36 +1,36 @@
 {
-  "name": "Optional overlap balance: Immortal Cultivation Heroes",
-  "description": "Reduces overlapping bonuses from Master of Combat and Anatomy, Impact and Nimbleness. Disabled by default.",
-  "version": "0.1.0",
-  "author": "QA",
-  "modType": "Skills",
-  "depends": [
-    "immortal-cultivation-heroes.l-skills",
-    "new-skills-pack.anatomy",
-    "new-skills-pack.impact",
-    "new-skills-pack.nimbleness"
-  ],
-  "skills": [
-    "config/skills.json"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "keepDisabled": true,
-  "polish": {
-    "name": "Opcjonalny balans: Immortal Cultivation Heroes",
-    "description": "Ogranicza nakładające się premie Master of Combat i Anatomii, Uderzenia oraz Zwinności. Domyślnie wyłączony."
-  },
-  "czech": {
-    "name": "Volitelné vyvážení: Immortal Cultivation Heroes",
-    "description": "Omezuje překryv bonusů Master of Combat s Anatomií, Úderností a Obratností. Ve výchozím stavu vypnuto."
-  },
-  "russian": {
-    "name": "Дополнительный баланс: Immortal Cultivation Heroes",
-    "description": "Ограничивает совпадающие бонусы Master of Combat и Анатомии, Натиска, Проворства. По умолчанию отключено."
-  },
-  "chinese": {
-    "name": "可选平衡：Immortal Cultivation Heroes",
-    "description": "限制Master of Combat与解剖学、冲击术、敏捷术的重叠加成。默认关闭。"
-  }
+	"name" : "Optional overlap balance: Immortal Cultivation Heroes",
+	"description" : "Reduces overlapping bonuses from Master of Combat and Anatomy, Impact and Nimbleness. Disabled by default.",
+	"version" : "0.1.0",
+	"author" : "QA",
+	"modType" : "Skills",
+	"depends" : [
+		"immortal-cultivation-heroes.l-skills",
+		"new-skills-pack.anatomy",
+		"new-skills-pack.impact",
+		"new-skills-pack.nimbleness"
+	],
+	"skills" : [
+		"config/skills.json"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"keepDisabled" : true,
+	"polish" : {
+		"name" : "Opcjonalny balans: Immortal Cultivation Heroes",
+		"description" : "Ogranicza nakładające się premie Master of Combat i Anatomii, Uderzenia oraz Zwinności. Domyślnie wyłączony."
+	},
+	"czech" : {
+		"name" : "Volitelné vyvážení: Immortal Cultivation Heroes",
+		"description" : "Omezuje překryv bonusů Master of Combat s Anatomií, Úderností a Obratností. Ve výchozím stavu vypnuto."
+	},
+	"russian" : {
+		"name" : "Дополнительный баланс: Immortal Cultivation Heroes",
+		"description" : "Ограничивает совпадающие бонусы Master of Combat и Анатомии, Натиска, Проворства. По умолчанию отключено."
+	},
+	"chinese" : {
+		"name" : "可选平衡：Immortal Cultivation Heroes",
+		"description" : "限制Master of Combat与解剖学、冲击术、敏捷术的重叠加成。默认关闭。"
+	}
 }

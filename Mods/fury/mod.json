@@ -1,45 +1,45 @@
 {
-  "name": "Fury",
-  "description": "<b>Basic</b>: After an attack, additional hostile creatures perish: 5% of the creatures killed by that attack, rounded down. Invincible targets are protected.<br><b>Advanced</b>: After an attack, additional hostile creatures perish: 8% of the creatures killed by that attack, rounded down. Invincible targets are protected.<br><b>Expert</b>: After an attack, additional hostile creatures perish: 12% of the creatures killed by that attack, rounded down. Invincible targets are protected.<br><br>Ex, Aldarion",
-  "author": "FallainBlack",
-  "version": "1.0.0",
-  "modType": "Skills",
-  "contact": "https://discord.gg/PDXDf8P8",
-  "changelog": {
-    "1.0.0": [
-      "Initial release"
-    ]
-  },
-  "skills": [
-    "config/skills/fury.json"
-  ],
-  "heroes": [
-    "config/heroes/nspex.json",
-    "config/heroes/nspaldarion.json"
-  ],
-  "chinese": {
-    "name": "狂暴术",
-    "description": "<b>初级</b>: 攻击后额外消灭敌方生物，数量为此次攻击击杀数的5%（向下取整）。无敌目标不受此效果影响。<br><b>中级</b>: 攻击后额外消灭敌方生物，数量为此次攻击击杀数的8%（向下取整）。无敌目标不受此效果影响。<br><b>高级</b>: 攻击后额外消灭敌方生物，数量为此次攻击击杀数的12%（向下取整）。无敌目标不受此效果影响。<br><br>Ex, Aldarion"
-  },
-  "czech": {
-    "name": "Zuřivost",
-    "description": "<b>Základní</b>: Po útoku zahyne dalších nepřátelských tvorů: 5% z počtu tvorů zabitých tímto útokem, zaokrouhleno dolů. Nezranitelné cíle jsou chráněny.<br><b>Pokročilá</b>: Po útoku zahyne dalších nepřátelských tvorů: 8% z počtu tvorů zabitých tímto útokem, zaokrouhleno dolů. Nezranitelné cíle jsou chráněny.<br><b>Expertní</b>: Po útoku zahyne dalších nepřátelských tvorů: 12% z počtu tvorů zabitých tímto útokem, zaokrouhleno dolů. Nezranitelné cíle jsou chráněny.<br><br>Ex, Aldarion"
-  },
-  "polish": {
-    "name": "Furia",
-    "description": "<b>Podstawowy</b>: Po ataku giną dodatkowe wrogie stworzenia: 5% liczby stworzeń zabitych tym atakiem, po zaokrągleniu w dół. Niezniszczalne cele są chronione.<br><b>Zaawansowany</b>: Po ataku giną dodatkowe wrogie stworzenia: 8% liczby stworzeń zabitych tym atakiem, po zaokrągleniu w dół. Niezniszczalne cele są chronione.<br><b>Mistrzowski</b>: Po ataku giną dodatkowe wrogie stworzenia: 12% liczby stworzeń zabitych tym atakiem, po zaokrągleniu w dół. Niezniszczalne cele są chronione.<br><br>Ex, Aldarion"
-  },
-  "russian": {
-    "name": "Ярость",
-    "description": "<b>Базовый</b>: После атаки дополнительно погибают вражеские существа: 5% от числа убитых этой атакой, с округлением вниз. Неуязвимые цели защищены.<br><b>Продвинутый</b>: После атаки дополнительно погибают вражеские существа: 8% от числа убитых этой атакой, с округлением вниз. Неуязвимые цели защищены.<br><b>Экспертный</b>: После атаки дополнительно погибают вражеские существа: 12% от числа убитых этой атакой, с округлением вниз. Неуязвимые цели защищены.<br><br>Ex, Aldarion"
-  },
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "bonuses": [
-    "config/bonuses.json"
-  ],
-  "scripts": [
-    "config/scripts.json"
-  ]
+	"name" : "Fury",
+	"description" : "<b>Basic</b>: After an attack, additional hostile creatures perish: 5% of the creatures killed by that attack, rounded down. Invincible targets are protected.<br><b>Advanced</b>: After an attack, additional hostile creatures perish: 8% of the creatures killed by that attack, rounded down. Invincible targets are protected.<br><b>Expert</b>: After an attack, additional hostile creatures perish: 12% of the creatures killed by that attack, rounded down. Invincible targets are protected.<br><br>Ex, Aldarion",
+	"author" : "FallainBlack",
+	"version" : "1.0.0",
+	"modType" : "Skills",
+	"contact" : "https://discord.gg/PDXDf8P8",
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	},
+	"skills" : [
+		"config/skills/fury.json"
+	],
+	"heroes" : [
+		"config/heroes/nspex.json",
+		"config/heroes/nspaldarion.json"
+	],
+	"chinese" : {
+		"name" : "狂暴术",
+		"description" : "<b>初级</b>: 攻击后额外消灭敌方生物，数量为此次攻击击杀数的5%（向下取整）。无敌目标不受此效果影响。<br><b>中级</b>: 攻击后额外消灭敌方生物，数量为此次攻击击杀数的8%（向下取整）。无敌目标不受此效果影响。<br><b>高级</b>: 攻击后额外消灭敌方生物，数量为此次攻击击杀数的12%（向下取整）。无敌目标不受此效果影响。<br><br>Ex, Aldarion"
+	},
+	"czech" : {
+		"name" : "Zuřivost",
+		"description" : "<b>Základní</b>: Po útoku zahyne dalších nepřátelských tvorů: 5% z počtu tvorů zabitých tímto útokem, zaokrouhleno dolů. Nezranitelné cíle jsou chráněny.<br><b>Pokročilá</b>: Po útoku zahyne dalších nepřátelských tvorů: 8% z počtu tvorů zabitých tímto útokem, zaokrouhleno dolů. Nezranitelné cíle jsou chráněny.<br><b>Expertní</b>: Po útoku zahyne dalších nepřátelských tvorů: 12% z počtu tvorů zabitých tímto útokem, zaokrouhleno dolů. Nezranitelné cíle jsou chráněny.<br><br>Ex, Aldarion"
+	},
+	"polish" : {
+		"name" : "Furia",
+		"description" : "<b>Podstawowy</b>: Po ataku giną dodatkowe wrogie stworzenia: 5% liczby stworzeń zabitych tym atakiem, po zaokrągleniu w dół. Niezniszczalne cele są chronione.<br><b>Zaawansowany</b>: Po ataku giną dodatkowe wrogie stworzenia: 8% liczby stworzeń zabitych tym atakiem, po zaokrągleniu w dół. Niezniszczalne cele są chronione.<br><b>Mistrzowski</b>: Po ataku giną dodatkowe wrogie stworzenia: 12% liczby stworzeń zabitych tym atakiem, po zaokrągleniu w dół. Niezniszczalne cele są chronione.<br><br>Ex, Aldarion"
+	},
+	"russian" : {
+		"name" : "Ярость",
+		"description" : "<b>Базовый</b>: После атаки дополнительно погибают вражеские существа: 5% от числа убитых этой атакой, с округлением вниз. Неуязвимые цели защищены.<br><b>Продвинутый</b>: После атаки дополнительно погибают вражеские существа: 8% от числа убитых этой атакой, с округлением вниз. Неуязвимые цели защищены.<br><b>Экспертный</b>: После атаки дополнительно погибают вражеские существа: 12% от числа убитых этой атакой, с округлением вниз. Неуязвимые цели защищены.<br><br>Ex, Aldarion"
+	},
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"bonuses" : [
+		"config/bonuses.json"
+	],
+	"scripts" : [
+		"config/scripts.json"
+	]
 }

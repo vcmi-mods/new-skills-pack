@@ -1,39 +1,39 @@
 {
-  "name": "Anatomy",
-  "description": "Allows your units to detect weak spots in enemies:<br>•&nbsp;Chance to deal double damage: <b>5% / 10% / 15%</b> based on skill level<br>•&nbsp;Random learning of this skill is extremely rare<br><br>•&nbsp;Adds new heroes specializing in Anatomy:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Teressa</b> for Necropolis<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Gwydion</b> for Tower",
-  "author": "FallainBlack",
-  "version": "1.0.0",
-  "modType": "Skills",
-  "contact": "https://discord.gg/PDXDf8P8",
-  "changelog": {
-    "1.0.0": [
-      "Initial release"
-    ]
-  },
-  "skills": [
-    "config/skills/anatomy.json"
-  ],
-  "heroes": [
-    "config/heroes/nspteressa.json",
-    "config/heroes/nspgwydion.json"
-  ],
-  "chinese": {
-    "name": "解剖学",
-    "description": "使你的部队能够洞察敌方弱点：<br>•&nbsp;造成双倍伤害的几率：<b>5% / 10% / 15%</b>基于技能等级<br>•&nbsp;随机学会此技能的几率极低<br><br>•&nbsp;新增特长解剖学的英雄：<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>特蕾莎</b>墓园阵营<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>格威迪恩</b>塔楼阵营"
-  },
-  "czech": {
-    "name": "Anatomie",
-    "description": "Umožňuje jednotkám v armádě nacházet slabá místa nepřátel:<br>•&nbsp;Šance na dvojnásobné poškození: <b>5% / 10% / 15%</b> dle úrovně dovednosti<br>•&nbsp;Náhodné naučení této dovednosti je velmi vzácné<br><br>•&nbsp;Přidává nové hrdiny se specializací na anatomii:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Teressa</b> pro Nekropoli<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Gwydion</b> pro Věž"
-  },
-  "polish": {
-    "name": "Anatomia",
-    "description": "Pozwala jednostkom w armii odnajdywać słabe punkty wrogów:<br>•&nbsp;Szansa na podwojone obrażenia: <b>5% / 10% / 15%</b> w zależności od poziomu umiejętności<br>•&nbsp;Losowe nauczenie się tej umiejętności jest bardzo rzadkie<br><br>•&nbsp;Dodaje nowych bohaterów ze specjalizacją w Anatomii:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Teressa</b> dla Nekropolii<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Gwydion</b> dla Wieży"
-  },
-  "russian": {
-    "name": "Анатомия",
-    "description": "Позволяет отрядам находить слабые места противников:<br>•&nbsp;Шанс нанести двойной урон: <b>5% / 10% / 15%</b> в зависимости от уровня навыка<br>•&nbsp;Случайное изучение этого навыка крайне маловероятно<br><br>•&nbsp;Добавляет новых героев со специализацией в Анатомии:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Тересса</b> для Некрополя<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Гвидион</b> для Башни"
-  },
-  "compatibility": {
-    "min": "1.8.0"
-  }
+	"name" : "Anatomy",
+	"description" : "Allows your units to detect weak spots in enemies:<br>•&nbsp;Chance to deal double damage: <b>5% / 10% / 15%</b> based on skill level<br>•&nbsp;Random learning of this skill is extremely rare<br><br>•&nbsp;Adds new heroes specializing in Anatomy:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Teressa</b> for Necropolis<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Gwydion</b> for Tower",
+	"author" : "FallainBlack",
+	"version" : "1.0.0",
+	"modType" : "Skills",
+	"contact" : "https://discord.gg/PDXDf8P8",
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	},
+	"skills" : [
+		"config/skills/anatomy.json"
+	],
+	"heroes" : [
+		"config/heroes/nspteressa.json",
+		"config/heroes/nspgwydion.json"
+	],
+	"chinese" : {
+		"name" : "解剖学",
+		"description" : "使你的部队能够洞察敌方弱点：<br>•&nbsp;造成双倍伤害的几率：<b>5% / 10% / 15%</b>基于技能等级<br>•&nbsp;随机学会此技能的几率极低<br><br>•&nbsp;新增特长解剖学的英雄：<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>特蕾莎</b>墓园阵营<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>格威迪恩</b>塔楼阵营"
+	},
+	"czech" : {
+		"name" : "Anatomie",
+		"description" : "Umožňuje jednotkám v armádě nacházet slabá místa nepřátel:<br>•&nbsp;Šance na dvojnásobné poškození: <b>5% / 10% / 15%</b> dle úrovně dovednosti<br>•&nbsp;Náhodné naučení této dovednosti je velmi vzácné<br><br>•&nbsp;Přidává nové hrdiny se specializací na anatomii:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Teressa</b> pro Nekropoli<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Gwydion</b> pro Věž"
+	},
+	"polish" : {
+		"name" : "Anatomia",
+		"description" : "Pozwala jednostkom w armii odnajdywać słabe punkty wrogów:<br>•&nbsp;Szansa na podwojone obrażenia: <b>5% / 10% / 15%</b> w zależności od poziomu umiejętności<br>•&nbsp;Losowe nauczenie się tej umiejętności jest bardzo rzadkie<br><br>•&nbsp;Dodaje nowych bohaterów ze specjalizacją w Anatomii:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Teressa</b> dla Nekropolii<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Gwydion</b> dla Wieży"
+	},
+	"russian" : {
+		"name" : "Анатомия",
+		"description" : "Позволяет отрядам находить слабые места противников:<br>•&nbsp;Шанс нанести двойной урон: <b>5% / 10% / 15%</b> в зависимости от уровня навыка<br>•&nbsp;Случайное изучение этого навыка крайне маловероятно<br><br>•&nbsp;Добавляет новых героев со специализацией в Анатомии:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Тересса</b> для Некрополя<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Гвидион</b> для Башни"
+	},
+	"compatibility" : {
+		"min" : "1.8.0"
+	}
 }

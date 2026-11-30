@@ -1,61 +1,61 @@
 {
-  "impact": {
-    "name": "Impact",
-    "gainChance": {
-      "might": 1,
-      "magic": 1
-    },
-    "specialty": [
-      "main"
-    ],
-    "base": {
-      "effects": {
-        "main": {
-          "type": "ENEMY_DEFENCE_REDUCTION"
-        }
-      }
-    },
-    "basic": {
-      "images": {
-        "small": "skills/impact/bsmall",
-        "medium": "skills/impact/bmedium",
-        "large": "skills/impact/blarge",
-        "scenarioBonus": "skills/impact/blargebonus"
-      },
-      "description": "{Basic Impact}\n\nYour creatures reduce enemy Defense by 3% when attacking.",
-      "effects": {
-        "main": {
-          "val": 3
-        }
-      }
-    },
-    "advanced": {
-      "images": {
-        "small": "skills/impact/asmall",
-        "medium": "skills/impact/amedium",
-        "large": "skills/impact/alarge",
-        "scenarioBonus": "skills/impact/alargebonus"
-      },
-      "description": "{Advanced Impact}\n\nYour creatures reduce enemy Defense by 6% when attacking.",
-      "effects": {
-        "main": {
-          "val": 6
-        }
-      }
-    },
-    "expert": {
-      "images": {
-        "small": "skills/impact/esmall",
-        "medium": "skills/impact/emedium",
-        "large": "skills/impact/elarge",
-        "scenarioBonus": "skills/impact/elargebonus"
-      },
-      "description": "{Expert Impact}\n\nYour creatures reduce enemy Defense by 9% when attacking.",
-      "effects": {
-        "main": {
-          "val": 9
-        }
-      }
-    }
-  }
+	"impact" : {
+		"name" : "Impact",
+		"gainChance" : {
+			"might" : 1,
+			"magic" : 1
+		},
+		"specialty" : [
+			"main"
+		],
+		"base" : {
+			"effects" : {
+				"main" : {
+					"type" : "ENEMY_DEFENCE_REDUCTION"
+				}
+			}
+		},
+		"basic" : {
+			"images" : {
+				"small" : "skills/impact/bsmall",
+				"medium" : "skills/impact/bmedium",
+				"large" : "skills/impact/blarge",
+				"scenarioBonus" : "skills/impact/blargebonus"
+			},
+			"description" : "{Basic Impact}\n\nYour creatures reduce enemy Defense by 3% when attacking.",
+			"effects" : {
+				"main" : {
+					"val" : 3
+				}
+			}
+		},
+		"advanced" : {
+			"images" : {
+				"small" : "skills/impact/asmall",
+				"medium" : "skills/impact/amedium",
+				"large" : "skills/impact/alarge",
+				"scenarioBonus" : "skills/impact/alargebonus"
+			},
+			"description" : "{Advanced Impact}\n\nYour creatures reduce enemy Defense by 6% when attacking.",
+			"effects" : {
+				"main" : {
+					"val" : 6
+				}
+			}
+		},
+		"expert" : {
+			"images" : {
+				"small" : "skills/impact/esmall",
+				"medium" : "skills/impact/emedium",
+				"large" : "skills/impact/elarge",
+				"scenarioBonus" : "skills/impact/elargebonus"
+			},
+			"description" : "{Expert Impact}\n\nYour creatures reduce enemy Defense by 9% when attacking.",
+			"effects" : {
+				"main" : {
+					"val" : 9
+				}
+			}
+		}
+	}
 }

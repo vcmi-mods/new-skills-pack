@@ -85,5 +85,13 @@
 	"skill.new-skills-pack.trapmaster.trapmaster.description.basic": "{Základní mistr pastí}\n\nNa začátku boje sesílá Jámu s bodci se silou kouzla 2.",
 	"skill.new-skills-pack.trapmaster.trapmaster.description.advanced": "{Lepší mistr pastí}\n\nNa začátku boje sesílá Jámu s bodci a Rychlou past se silou kouzla 5.",
 	"skill.new-skills-pack.trapmaster.trapmaster.description.expert": "{Expertní mistr pastí}\n\nNa začátku boje sesílá Jámu s bodci a Rychlou past se silou kouzla 10.",
-	"skill.new-skills-pack.trapmaster.trapmaster.name": "Mistr pastí"
+	"skill.new-skills-pack.trapmaster.trapmaster.name": "Mistr pastí",
+	"mod.compat-ich.name": "Volitelné vyvážení: Immortal Cultivation Heroes",
+	"mod.compat-ich.description": "Omezuje překryv bonusů Master of Combat s Anatomií, Úderností a Obratností. Ve výchozím stavu vypnuto.",
+	"mod.compat-tabistraps.name": "Volitelná kompatibilita: ochrana Tabise",
+	"mod.compat-tabistraps.description": "Rozšiřuje stávající ochranu Tabise na pasti s hroty a rychlé pasti. Skryté pasti nelze odstranit. Ve výchozím stavu vypnuto.",
+	"mod.compat-tge.name": "Volitelné vyvážení: The Great Expansion",
+	"mod.compat-tge.description": "Omezuje překryv bonusů Údernosti a Enchant Weapons, Obratnosti a Blade Bane. Ve výchozím stavu vypnuto.",
+	"mod.omnimancy.disablemagic.name": "Nahradit klasické školy magie",
+	"mod.omnimancy.disablemagic.description": "Volitelně znemožní učení čtyř klasických škol magie a upraví vybrané hrdiny, objekty mapy a univerzitu Soutoku."
 }

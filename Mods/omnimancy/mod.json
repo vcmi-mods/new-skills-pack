@@ -1,38 +1,38 @@
 {
-  "name": "Omnimancy",
-  "description": "<b>Basic</b>: Grants mastery of Air, Earth, Fire and Water Magic. Effective mastery equals the lower of the Omnimancy level and the number of learned supporting skills: Wisdom, Scholar and Intelligence (at any level). At this level, mastery is capped at Basic.<br><b>Advanced</b>: Grants mastery of Air, Earth, Fire and Water Magic. Effective mastery equals the lower of the Omnimancy level and the number of learned supporting skills: Wisdom, Scholar and Intelligence (at any level). At this level, mastery is capped at Advanced.<br><b>Expert</b>: Grants mastery of Air, Earth, Fire and Water Magic. Effective mastery equals the lower of the Omnimancy level and the number of learned supporting skills: Wisdom, Scholar and Intelligence (at any level). At this level, mastery is capped at Expert.<br><br>Conventional magic schools remain available unless the optional replacement submod is enabled.",
-  "author": "kdmcser, Maestro & xiasimanniu",
-  "version": "1.0.0",
-  "contact": "",
-  "modType": "Skills",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "conflicts": [
-    "phoenix-as-a-dream"
-  ],
-  "changelog": {
-    "1.0.0": [
-      "Initial release"
-    ]
-  },
-  "chinese": {
-    "name": "全知魔法",
-    "description": "<b>初级</b>: 提供气系、土系、火系和水系魔法的掌握等级。实际等级取全知魔法等级与已学辅助技能数量中的较低值；辅助技能为智慧术、学术和智力（任意等级）。当前上限：初级。<br><b>中级</b>: 提供气系、土系、火系和水系魔法的掌握等级。实际等级取全知魔法等级与已学辅助技能数量中的较低值；辅助技能为智慧术、学术和智力（任意等级）。当前上限：中级。<br><b>高级</b>: 提供气系、土系、火系和水系魔法的掌握等级。实际等级取全知魔法等级与已学辅助技能数量中的较低值；辅助技能为智慧术、学术和智力（任意等级）。当前上限：高级。<br><br>除非启用可选替换模块，否则经典魔法技能仍可学习。"
-  },
-  "czech": {
-    "name": "Omnimancie",
-    "description": "<b>Základní</b>: Poskytuje znalost magie vzduchu, země, ohně a vody. Účinná úroveň je nižší z úrovně omnimancie a počtu naučených podpůrných dovedností: Moudrost, Učenec a Inteligence (na libovolné úrovni). Maximum: základní.<br><b>Pokročilá</b>: Poskytuje znalost magie vzduchu, země, ohně a vody. Účinná úroveň je nižší z úrovně omnimancie a počtu naučených podpůrných dovedností: Moudrost, Učenec a Inteligence (na libovolné úrovni). Maximum: pokročilá.<br><b>Expertní</b>: Poskytuje znalost magie vzduchu, země, ohně a vody. Účinná úroveň je nižší z úrovně omnimancie a počtu naučených podpůrných dovedností: Moudrost, Učenec a Inteligence (na libovolné úrovni). Maximum: expertní.<br><br>Klasické školy zůstávají dostupné, pokud není zapnut volitelný náhradní submod."
-  },
-  "polish": {
-    "name": "Omnimancja",
-    "description": "<b>Podstawowy</b>: Zapewnia opanowanie magii powietrza, ziemi, ognia i wody. Efektywny poziom to niższa z dwóch wartości: poziom Omnimancji i liczba posiadanych umiejętności wspierających (Mądrość, Uczony i Inteligencja, na dowolnym poziomie). Maksymalny poziom efektu: podstawowy.<br><b>Zaawansowany</b>: Zapewnia opanowanie magii powietrza, ziemi, ognia i wody. Efektywny poziom to niższa z dwóch wartości: poziom Omnimancji i liczba posiadanych umiejętności wspierających (Mądrość, Uczony i Inteligencja, na dowolnym poziomie). Maksymalny poziom efektu: zaawansowany.<br><b>Mistrzowski</b>: Zapewnia opanowanie magii powietrza, ziemi, ognia i wody. Efektywny poziom to niższa z dwóch wartości: poziom Omnimancji i liczba posiadanych umiejętności wspierających (Mądrość, Uczony i Inteligencja, na dowolnym poziomie). Maksymalny poziom efektu: mistrzowski.<br><br>Klasyczne szkoły pozostają dostępne, o ile nie włączono opcjonalnego submoda zastępującego je."
-  },
-  "russian": {
-    "name": "Омнимантия",
-    "description": "<b>Базовый</b>: Даёт владение магией Воздуха, Земли, Огня и Воды. Эффективный уровень равен меньшему из уровня Омнимантии и числа изученных вспомогательных навыков: Мудрость, Грамотность и Интеллект (любого уровня). Максимум: базовый.<br><b>Продвинутый</b>: Даёт владение магией Воздуха, Земли, Огня и Воды. Эффективный уровень равен меньшему из уровня Омнимантии и числа изученных вспомогательных навыков: Мудрость, Грамотность и Интеллект (любого уровня). Максимум: продвинутый.<br><b>Экспертный</b>: Даёт владение магией Воздуха, Земли, Огня и Воды. Эффективный уровень равен меньшему из уровня Омнимантии и числа изученных вспомогательных навыков: Мудрость, Грамотность и Интеллект (любого уровня). Максимум: экспертный.<br><br>Классические школы доступны, если не включён дополнительный модуль их замены."
-  },
-  "skills": [
-    "config/omnimancy/skills/omnimancy.json"
-  ]
+	"name" : "Omnimancy",
+	"description" : "<b>Basic</b>: Grants mastery of Air, Earth, Fire and Water Magic. Effective mastery equals the lower of the Omnimancy level and the number of learned supporting skills: Wisdom, Scholar and Intelligence (at any level). At this level, mastery is capped at Basic.<br><b>Advanced</b>: Grants mastery of Air, Earth, Fire and Water Magic. Effective mastery equals the lower of the Omnimancy level and the number of learned supporting skills: Wisdom, Scholar and Intelligence (at any level). At this level, mastery is capped at Advanced.<br><b>Expert</b>: Grants mastery of Air, Earth, Fire and Water Magic. Effective mastery equals the lower of the Omnimancy level and the number of learned supporting skills: Wisdom, Scholar and Intelligence (at any level). At this level, mastery is capped at Expert.<br><br>Conventional magic schools remain available unless the optional replacement submod is enabled.",
+	"author" : "kdmcser, Maestro & xiasimanniu",
+	"version" : "1.0.0",
+	"contact" : "",
+	"modType" : "Skills",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"conflicts" : [
+		"phoenix-as-a-dream"
+	],
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	},
+	"chinese" : {
+		"name" : "全知魔法",
+		"description" : "<b>初级</b>: 提供气系、土系、火系和水系魔法的掌握等级。实际等级取全知魔法等级与已学辅助技能数量中的较低值；辅助技能为智慧术、学术和智力（任意等级）。当前上限：初级。<br><b>中级</b>: 提供气系、土系、火系和水系魔法的掌握等级。实际等级取全知魔法等级与已学辅助技能数量中的较低值；辅助技能为智慧术、学术和智力（任意等级）。当前上限：中级。<br><b>高级</b>: 提供气系、土系、火系和水系魔法的掌握等级。实际等级取全知魔法等级与已学辅助技能数量中的较低值；辅助技能为智慧术、学术和智力（任意等级）。当前上限：高级。<br><br>除非启用可选替换模块，否则经典魔法技能仍可学习。"
+	},
+	"czech" : {
+		"name" : "Omnimancie",
+		"description" : "<b>Základní</b>: Poskytuje znalost magie vzduchu, země, ohně a vody. Účinná úroveň je nižší z úrovně omnimancie a počtu naučených podpůrných dovedností: Moudrost, Učenec a Inteligence (na libovolné úrovni). Maximum: základní.<br><b>Pokročilá</b>: Poskytuje znalost magie vzduchu, země, ohně a vody. Účinná úroveň je nižší z úrovně omnimancie a počtu naučených podpůrných dovedností: Moudrost, Učenec a Inteligence (na libovolné úrovni). Maximum: pokročilá.<br><b>Expertní</b>: Poskytuje znalost magie vzduchu, země, ohně a vody. Účinná úroveň je nižší z úrovně omnimancie a počtu naučených podpůrných dovedností: Moudrost, Učenec a Inteligence (na libovolné úrovni). Maximum: expertní.<br><br>Klasické školy zůstávají dostupné, pokud není zapnut volitelný náhradní submod."
+	},
+	"polish" : {
+		"name" : "Omnimancja",
+		"description" : "<b>Podstawowy</b>: Zapewnia opanowanie magii powietrza, ziemi, ognia i wody. Efektywny poziom to niższa z dwóch wartości: poziom Omnimancji i liczba posiadanych umiejętności wspierających (Mądrość, Uczony i Inteligencja, na dowolnym poziomie). Maksymalny poziom efektu: podstawowy.<br><b>Zaawansowany</b>: Zapewnia opanowanie magii powietrza, ziemi, ognia i wody. Efektywny poziom to niższa z dwóch wartości: poziom Omnimancji i liczba posiadanych umiejętności wspierających (Mądrość, Uczony i Inteligencja, na dowolnym poziomie). Maksymalny poziom efektu: zaawansowany.<br><b>Mistrzowski</b>: Zapewnia opanowanie magii powietrza, ziemi, ognia i wody. Efektywny poziom to niższa z dwóch wartości: poziom Omnimancji i liczba posiadanych umiejętności wspierających (Mądrość, Uczony i Inteligencja, na dowolnym poziomie). Maksymalny poziom efektu: mistrzowski.<br><br>Klasyczne szkoły pozostają dostępne, o ile nie włączono opcjonalnego submoda zastępującego je."
+	},
+	"russian" : {
+		"name" : "Омнимантия",
+		"description" : "<b>Базовый</b>: Даёт владение магией Воздуха, Земли, Огня и Воды. Эффективный уровень равен меньшему из уровня Омнимантии и числа изученных вспомогательных навыков: Мудрость, Грамотность и Интеллект (любого уровня). Максимум: базовый.<br><b>Продвинутый</b>: Даёт владение магией Воздуха, Земли, Огня и Воды. Эффективный уровень равен меньшему из уровня Омнимантии и числа изученных вспомогательных навыков: Мудрость, Грамотность и Интеллект (любого уровня). Максимум: продвинутый.<br><b>Экспертный</b>: Даёт владение магией Воздуха, Земли, Огня и Воды. Эффективный уровень равен меньшему из уровня Омнимантии и числа изученных вспомогательных навыков: Мудрость, Грамотность и Интеллект (любого уровня). Максимум: экспертный.<br><br>Классические школы доступны, если не включён дополнительный модуль их замены."
+	},
+	"skills" : [
+		"config/omnimancy/skills/omnimancy.json"
+	]
 }

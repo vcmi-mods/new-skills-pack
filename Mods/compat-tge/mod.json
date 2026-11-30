@@ -1,35 +1,35 @@
 {
-  "name": "Optional overlap balance: The Great Expansion",
-  "description": "Reduces overlapping bonuses from Impact and Enchant Weapons, and Nimbleness and Blade Bane. Disabled by default.",
-  "version": "0.1.0",
-  "author": "QA",
-  "modType": "Skills",
-  "depends": [
-    "the-great-expansion",
-    "new-skills-pack.impact",
-    "new-skills-pack.nimbleness"
-  ],
-  "skills": [
-    "config/skills.json"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "keepDisabled": true,
-  "polish": {
-    "name": "Opcjonalny balans: The Great Expansion",
-    "description": "Ogranicza nakładające się premie Uderzenia i Enchant Weapons oraz Zwinności i Blade Bane. Domyślnie wyłączony."
-  },
-  "czech": {
-    "name": "Volitelné vyvážení: The Great Expansion",
-    "description": "Omezuje překryv bonusů Údernosti a Enchant Weapons, Obratnosti a Blade Bane. Ve výchozím stavu vypnuto."
-  },
-  "russian": {
-    "name": "Дополнительный баланс: The Great Expansion",
-    "description": "Ограничивает совпадающие бонусы Натиска и Enchant Weapons, Проворства и Blade Bane. По умолчанию отключено."
-  },
-  "chinese": {
-    "name": "可选平衡：The Great Expansion",
-    "description": "限制冲击术与Enchant Weapons、敏捷术与Blade Bane的重叠加成。默认关闭。"
-  }
+	"name" : "Optional overlap balance: The Great Expansion",
+	"description" : "Reduces overlapping bonuses from Impact and Enchant Weapons, and Nimbleness and Blade Bane. Disabled by default.",
+	"version" : "0.1.0",
+	"author" : "QA",
+	"modType" : "Skills",
+	"depends" : [
+		"the-great-expansion",
+		"new-skills-pack.impact",
+		"new-skills-pack.nimbleness"
+	],
+	"skills" : [
+		"config/skills.json"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"keepDisabled" : true,
+	"polish" : {
+		"name" : "Opcjonalny balans: The Great Expansion",
+		"description" : "Ogranicza nakładające się premie Uderzenia i Enchant Weapons oraz Zwinności i Blade Bane. Domyślnie wyłączony."
+	},
+	"czech" : {
+		"name" : "Volitelné vyvážení: The Great Expansion",
+		"description" : "Omezuje překryv bonusů Údernosti a Enchant Weapons, Obratnosti a Blade Bane. Ve výchozím stavu vypnuto."
+	},
+	"russian" : {
+		"name" : "Дополнительный баланс: The Great Expansion",
+		"description" : "Ограничивает совпадающие бонусы Натиска и Enchant Weapons, Проворства и Blade Bane. По умолчанию отключено."
+	},
+	"chinese" : {
+		"name" : "可选平衡：The Great Expansion",
+		"description" : "限制冲击术与Enchant Weapons、敏捷术与Blade Bane的重叠加成。默认关闭。"
+	}
 }

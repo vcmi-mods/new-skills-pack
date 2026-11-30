@@ -1,34 +1,34 @@
 {
-  "name": "Optional compatibility: Tabis trap protection",
-  "description": "Extends Tabis’s existing protection to Spike Pit and Quick Trap. Hidden traps cannot be cleared. Disabled by default.",
-  "version": "0.1.0",
-  "author": "QA",
-  "modType": "Skills",
-  "keepDisabled": true,
-  "depends": [
-    "skillmasters",
-    "new-skills-pack.trapmaster"
-  ],
-  "scripts": [
-    "config/scripts.json"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "polish": {
-    "name": "Opcjonalna kompatybilność: ochrona Tabisa",
-    "description": "Rozszerza dotychczasową ochronę Tabisa na kolczaste pułapki i sidła. Ukrytych pułapek nie można usuwać. Domyślnie wyłączony."
-  },
-  "czech": {
-    "name": "Volitelná kompatibilita: ochrana Tabise",
-    "description": "Rozšiřuje stávající ochranu Tabise na pasti s hroty a rychlé pasti. Skryté pasti nelze odstranit. Ve výchozím stavu vypnuto."
-  },
-  "russian": {
-    "name": "Дополнительная совместимость: защита Табиса",
-    "description": "Расширяет существующую защиту Табиса на ямы с шипами и быстрые ловушки. Скрытые ловушки нельзя убрать. По умолчанию отключено."
-  },
-  "chinese": {
-    "name": "可选兼容：Tabis的陷阱防护",
-    "description": "将Tabis现有防护扩展至尖刺陷阱和快速陷阱。隐藏陷阱无法清除。默认关闭。"
-  }
+	"name" : "Optional compatibility: Tabis trap protection",
+	"description" : "Extends Tabis’s existing protection to Spike Pit and Quick Trap. Hidden traps cannot be cleared. Disabled by default.",
+	"version" : "0.1.0",
+	"author" : "QA",
+	"modType" : "Skills",
+	"keepDisabled" : true,
+	"depends" : [
+		"skillmasters",
+		"new-skills-pack.trapmaster"
+	],
+	"scripts" : [
+		"config/scripts.json"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"polish" : {
+		"name" : "Opcjonalna kompatybilność: ochrona Tabisa",
+		"description" : "Rozszerza dotychczasową ochronę Tabisa na kolczaste pułapki i sidła. Ukrytych pułapek nie można usuwać. Domyślnie wyłączony."
+	},
+	"czech" : {
+		"name" : "Volitelná kompatibilita: ochrana Tabise",
+		"description" : "Rozšiřuje stávající ochranu Tabise na pasti s hroty a rychlé pasti. Skryté pasti nelze odstranit. Ve výchozím stavu vypnuto."
+	},
+	"russian" : {
+		"name" : "Дополнительная совместимость: защита Табиса",
+		"description" : "Расширяет существующую защиту Табиса на ямы с шипами и быстрые ловушки. Скрытые ловушки нельзя убрать. По умолчанию отключено."
+	},
+	"chinese" : {
+		"name" : "可选兼容：Tabis的陷阱防护",
+		"description" : "将Tabis现有防护扩展至尖刺陷阱和快速陷阱。隐藏陷阱无法清除。默认关闭。"
+	}
 }

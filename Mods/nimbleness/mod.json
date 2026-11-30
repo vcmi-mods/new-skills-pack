@@ -1,39 +1,39 @@
 {
-  "name": "Nimbleness",
-  "description": "<b>Basic</b>: Your creatures reduce the Attack of attacking enemies by 4%.<br><b>Advanced</b>: Your creatures reduce the Attack of attacking enemies by 8%.<br><b>Expert</b>: Your creatures reduce the Attack of attacking enemies by 12%.<br><br>Ellaria, Newt",
-  "author": "FallainBlack",
-  "version": "1.0.0",
-  "modType": "Skills",
-  "contact": "https://discord.gg/PDXDf8P8",
-  "changelog": {
-    "1.0.0": [
-      "Initial release"
-    ]
-  },
-  "skills": [
-    "config/skills/nimbleness.json"
-  ],
-  "heroes": [
-    "config/heroes/nspellaria.json",
-    "config/heroes/nspnewt.json"
-  ],
-  "chinese": {
-    "name": "敏捷术",
-    "description": "<b>初级</b>: 你的部队使攻击它们的敌方攻击力降低4%。<br><b>中级</b>: 你的部队使攻击它们的敌方攻击力降低8%。<br><b>高级</b>: 你的部队使攻击它们的敌方攻击力降低12%。<br><br>Ellaria, Newt"
-  },
-  "czech": {
-    "name": "Obratnost",
-    "description": "<b>Základní</b>: Tvé jednotky snižují útok útočících nepřátel o 4%.<br><b>Pokročilá</b>: Tvé jednotky snižují útok útočících nepřátel o 8%.<br><b>Expertní</b>: Tvé jednotky snižují útok útočících nepřátel o 12%.<br><br>Ellaria, Newt"
-  },
-  "polish": {
-    "name": "Zwinność",
-    "description": "<b>Podstawowy</b>: Twoje jednostki obniżają atak atakujących je wrogów o 4%.<br><b>Zaawansowany</b>: Twoje jednostki obniżają atak atakujących je wrogów o 8%.<br><b>Mistrzowski</b>: Twoje jednostki obniżają atak atakujących je wrogów o 12%.<br><br>Ellaria, Newt"
-  },
-  "russian": {
-    "name": "Проворство",
-    "description": "<b>Базовый</b>: Ваши существа снижают атаку атакующих их врагов на 4%.<br><b>Продвинутый</b>: Ваши существа снижают атаку атакующих их врагов на 8%.<br><b>Экспертный</b>: Ваши существа снижают атаку атакующих их врагов на 12%.<br><br>Ellaria, Newt"
-  },
-  "compatibility": {
-    "min": "1.8.0"
-  }
+	"name" : "Nimbleness",
+	"description" : "<b>Basic</b>: Your creatures reduce the Attack of attacking enemies by 4%.<br><b>Advanced</b>: Your creatures reduce the Attack of attacking enemies by 8%.<br><b>Expert</b>: Your creatures reduce the Attack of attacking enemies by 12%.<br><br>Ellaria, Newt",
+	"author" : "FallainBlack",
+	"version" : "1.0.0",
+	"modType" : "Skills",
+	"contact" : "https://discord.gg/PDXDf8P8",
+	"changelog" : {
+		"1.0.0" : [
+			"Initial release"
+		]
+	},
+	"skills" : [
+		"config/skills/nimbleness.json"
+	],
+	"heroes" : [
+		"config/heroes/nspellaria.json",
+		"config/heroes/nspnewt.json"
+	],
+	"chinese" : {
+		"name" : "敏捷术",
+		"description" : "<b>初级</b>: 你的部队使攻击它们的敌方攻击力降低4%。<br><b>中级</b>: 你的部队使攻击它们的敌方攻击力降低8%。<br><b>高级</b>: 你的部队使攻击它们的敌方攻击力降低12%。<br><br>Ellaria, Newt"
+	},
+	"czech" : {
+		"name" : "Obratnost",
+		"description" : "<b>Základní</b>: Tvé jednotky snižují útok útočících nepřátel o 4%.<br><b>Pokročilá</b>: Tvé jednotky snižují útok útočících nepřátel o 8%.<br><b>Expertní</b>: Tvé jednotky snižují útok útočících nepřátel o 12%.<br><br>Ellaria, Newt"
+	},
+	"polish" : {
+		"name" : "Zwinność",
+		"description" : "<b>Podstawowy</b>: Twoje jednostki obniżają atak atakujących je wrogów o 4%.<br><b>Zaawansowany</b>: Twoje jednostki obniżają atak atakujących je wrogów o 8%.<br><b>Mistrzowski</b>: Twoje jednostki obniżają atak atakujących je wrogów o 12%.<br><br>Ellaria, Newt"
+	},
+	"russian" : {
+		"name" : "Проворство",
+		"description" : "<b>Базовый</b>: Ваши существа снижают атаку атакующих их врагов на 4%.<br><b>Продвинутый</b>: Ваши существа снижают атаку атакующих их врагов на 8%.<br><b>Экспертный</b>: Ваши существа снижают атаку атакующих их врагов на 12%.<br><br>Ellaria, Newt"
+	},
+	"compatibility" : {
+		"min" : "1.8.0"
+	}
 }
