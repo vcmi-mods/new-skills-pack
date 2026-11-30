@@ -1,61 +1,61 @@
 {
-	"nimbleness" : {
-		"name" : "Nimbleness",
-		"gainChance" : {
-			"might" : 1,
-			"magic" : 1
-		},
-		"specialty" : [
-			"main"
-		],
-		"base" : {
-			"effects" : {
-				"main" : {
-					"type" : "ENEMY_ATTACK_REDUCTION"
-				}
-			}
-		},
-		"basic" : {
-			"images" : {
-				"small" : "skills/nimbleness/bnimblenesssmall",
-				"medium" : "skills/nimbleness/bnimblenessmedium",
-				"large" : "skills/nimbleness/bnimblenesslarge",
-				"scenarioBonus" : "skills/nimbleness/bnimblenessbonus"
-			},
-			"description" : "{Basic Nimbleness}\n\nNimbleness allows your unit to Partially avoid an enemy attack, reducing his attack by 5%.",
-			"effects" : {
-				"main" : {
-					"val" : 5
-				}
-			}
-		},
-		"advanced" : {
-			"images" : {
-				"small" : "skills/nimbleness/animblenesssmall",
-				"medium" : "skills/nimbleness/animblenessmedium",
-				"large" : "skills/nimbleness/animblenesslarge",
-				"scenarioBonus" : "skills/nimbleness/animblenessbonus"
-			},
-			"description" : "{Advanced Nimbleness}\n\nNimbleness allows your unit to Partially avoid an enemy attack, reducing his attack by 10%.",
-			"effects" : {
-				"main" : {
-					"val" : 10
-				}
-			}
-		},
-		"expert" : {
-			"images" : {
-				"small" : "skills/nimbleness/enimblenesssmall",
-				"medium" : "skills/nimbleness/enimblenessmedium",
-				"large" : "skills/nimbleness/enimblenesslarge",
-				"scenarioBonus" : "skills/nimbleness/enimblenessbonus"
-			},
-			"description" : "{Expert Nimbleness}\n\nNimbleness allows your unit to Partially avoid an enemy attack, reducing his attack by 15%.",
-			"effects" : {
-				"main" : {
-					"val" : 15
-				}
-			}
-		}
-	}
+  "nimbleness": {
+    "name": "Nimbleness",
+    "gainChance": {
+      "might": 1,
+      "magic": 1
+    },
+    "specialty": [
+      "main"
+    ],
+    "base": {
+      "effects": {
+        "main": {
+          "type": "ENEMY_ATTACK_REDUCTION"
+        }
+      }
+    },
+    "basic": {
+      "images": {
+        "small": "skills/nimbleness/bnimblenesssmall",
+        "medium": "skills/nimbleness/bnimblenessmedium",
+        "large": "skills/nimbleness/bnimblenesslarge",
+        "scenarioBonus": "skills/nimbleness/bnimblenessbonus"
+      },
+      "description": "{Basic Nimbleness}\n\nYour creatures reduce the Attack of attacking enemies by 4%.",
+      "effects": {
+        "main": {
+          "val": 4
+        }
+      }
+    },
+    "advanced": {
+      "images": {
+        "small": "skills/nimbleness/animblenesssmall",
+        "medium": "skills/nimbleness/animblenessmedium",
+        "large": "skills/nimbleness/animblenesslarge",
+        "scenarioBonus": "skills/nimbleness/animblenessbonus"
+      },
+      "description": "{Advanced Nimbleness}\n\nYour creatures reduce the Attack of attacking enemies by 8%.",
+      "effects": {
+        "main": {
+          "val": 8
+        }
+      }
+    },
+    "expert": {
+      "images": {
+        "small": "skills/nimbleness/enimblenesssmall",
+        "medium": "skills/nimbleness/enimblenessmedium",
+        "large": "skills/nimbleness/enimblenesslarge",
+        "scenarioBonus": "skills/nimbleness/enimblenessbonus"
+      },
+      "description": "{Expert Nimbleness}\n\nYour creatures reduce the Attack of attacking enemies by 12%.",
+      "effects": {
+        "main": {
+          "val": 12
+        }
+      }
+    }
+  }
 }

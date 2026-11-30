@@ -1,64 +1,71 @@
 {
-	"nspellaria" : {
-		"army" : [
-			{
-				"creature" : "dwarf",
-				"min" : 10,
-				"max" : 20
-			},
-			{
-				"creature" : "woodElf",
-				"min" : 4,
-				"max" : 7
-			},
-			{
-				"creature" : "dendroidGuard",
-				"min" : 2,
-				"max" : 3
-			}
-		],
-
-		"female" : true,
-		"class" : "ranger",
-		"images" : {
-			"specialtySmall" : "skills/nimbleness/bnimblenesssmall",
-			"specialtyLarge" : "skills/nimbleness/bnimblenessmedium",
-			"small" : "heroes/nspellaria/nspellarias",
-			"large" : "heroes/nspellaria/nspellarial"
-		},
-		"skills" : [
-			{
-				"level" : "basic",
-				"skill" : "nimbleness"
-			},
-			{
-				"level" : "basic",
-				"skill" : "tactics"
-			}
-		],
-		"specialty" : {
-			"bonuses" : {
-				"nimbleness" : {
-					"type" : "ENEMY_ATTACK_REDUCTION",
-					"targetSourceType" : "SECONDARY_SKILL",
-					"val" : 0,
-					"valueType" : "ADDITIVE_VALUE",
-					"updater" : {
-						"type" : "GROWS_WITH_LEVEL",
-						"valPer20" : 10,
-						"stepSize" : 2
-					}
-				}
-			}
-		},
-		"texts" : {
-			"biography" : "Ellaria was a member of an elite group of AvLee border guards called the War Dancers. After the invasion of Kreegen, she is the last of them. To this day, Ellaria guards AvLee's borders and makes guerrilla attacks on the enemies of her home.",
-			"name" : "Ellaria",
-			"specialty" : {
-				"description" : "Increase Nimbleness by 1% per 2 Heroe levels",
-				"name" : "Nimbleness",
-				"tooltip" : "Secondary skill bonus: Nimbleness"
-			}
-		}
-	}
+  "nspellaria": {
+    "army": [
+      {
+        "creature": "dwarf",
+        "min": 10,
+        "max": 20
+      },
+      {
+        "creature": "woodElf",
+        "min": 4,
+        "max": 7
+      },
+      {
+        "creature": "dendroidGuard",
+        "min": 2,
+        "max": 3
+      }
+    ],
+    "female": true,
+    "class": "ranger",
+    "images": {
+      "specialtySmall": "skills/nimbleness/bnimblenesssmall",
+      "specialtyLarge": "skills/nimbleness/bnimblenessmedium",
+      "small": "heroes/nspellaria/nspellarias",
+      "large": "heroes/nspellaria/nspellarial"
+    },
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "nimbleness"
+      },
+      {
+        "level": "basic",
+        "skill": "tactics"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "nimbleness": {
+          "type": "ENEMY_ATTACK_REDUCTION",
+          "targetSourceType": "SECONDARY_SKILL",
+          "val": 0,
+          "valueType": "ADDITIVE_VALUE",
+          "updater": {
+            "type": "GROWS_WITH_LEVEL",
+            "valPer20": 20,
+            "stepSize": 6
+          },
+          "limiters": [
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "ENEMY_ATTACK_REDUCTION",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "new-skills-pack.nimbleness:nimbleness"
+            }
+          ]
+        }
+      }
+    },
+    "texts": {
+      "biography": "Ellaria was a member of an elite group of AvLee border guards called the War Dancers. After the invasion of Kreegen, she is the last of them. To this day, Ellaria guards AvLee's borders and makes guerrilla attacks on the enemies of her home.",
+      "name": "Ellaria",
+      "specialty": {
+        "description": "While the corresponding secondary skill is learned, increases its effect by 1 percentage point per 6 hero levels.",
+        "name": "Nimbleness",
+        "tooltip": "Secondary skill bonus: Nimbleness"
+      }
+    }
+  }
 }

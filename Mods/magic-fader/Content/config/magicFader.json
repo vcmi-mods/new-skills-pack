@@ -1,61 +1,61 @@
 {
-	"magicFader" : {
-		"name" : "Magic Fader",
-		"gainChance" : {
-			"might" : 1,
-			"magic" : 1
-		},
-		"specialty" : [], // no generic specialty
-		"base" : {
-			"effects" : {
-				"blockCast" : {
-					"type" : "OPENING_BATTLE_SPELL",
-					"valueType" : "BASE_NUMBER",
-					"val" : 2
-				}
-			}
-		},
-		"basic" : {
-			"images" : {
-				"small" : "skills/magicFaderSmallBasic",
-				"medium" : "skills/magicFaderMediumBasic",
-				"large" : "skills/magicFaderLargeBasic",
-				"scenarioBonus" : "skills/magicFaderBonusBasic"
-			},
-			"description" : "{Basic Magic Fader}\n\nA magical suppression field envelops the battlefield, preventing enemy heroes from casting level 5 spells during combat.",
-			"effects" : {
-				"blockCast" : {
-					"subtype" : "spell.blockBas"
-				}
-			}
-		},
-		"advanced" : {
-			"images" : {
-				"small" : "skills/magicFaderSmallAdvanced",
-				"medium" : "skills/magicFaderMediumAdvanced",
-				"large" : "skills/magicFaderLargeAdvanced",
-				"scenarioBonus" : "skills/magicFaderBonusAdvanced"
-			},
-			"description" : "{Advanced Magic Fader}\n\nA magical suppression field envelops the battlefield, preventing enemy heroes from casting level 4 and 5 spells during combat.",
-			"effects" : {
-				"blockCast" : {
-					"subtype" : "spell.blockAdv"
-				}
-			}
-		},
-		"expert" : {
-			"images" : {
-				"small" : "skills/magicFaderSmallExpert",
-				"medium" : "skills/magicFaderMediumExpert",
-				"large" : "skills/magicFaderLargeExpert",
-				"scenarioBonus" : "skills/magicFaderBonusExpert"
-			},
-			"description" : "{Expert Magic Fader}\n\nA magical suppression field envelops the battlefield, preventing enemy heroes from casting level 3, 4 and 5 spells during combat.",
-			"effects" : {
-				"blockCast" : {
-					"subtype" : "spell.blockExp"
-				}
-			}
-		}
-	}
+  "magicFader": {
+    "name": "Magic Fader",
+    "gainChance": {
+      "might": 1,
+      "magic": 1
+    },
+    "specialty": [],
+    "base": {
+      "effects": {
+        "blockCast": {
+          "type": "OPENING_BATTLE_SPELL",
+          "valueType": "BASE_NUMBER",
+          "val": 2
+        }
+      }
+    },
+    "basic": {
+      "images": {
+        "small": "skills/magicFaderSmallBasic",
+        "medium": "skills/magicFaderMediumBasic",
+        "large": "skills/magicFaderLargeBasic",
+        "scenarioBonus": "skills/magicFaderBonusBasic"
+      },
+      "description": "{Basic Magic Fader}\n\nAt the start of battle, blocks enemy hero spells of level 5. Dispel removes the effect for the rest of the battle.",
+      "effects": {
+        "blockCast": {
+          "subtype": "spell.blockBas"
+        }
+      }
+    },
+    "advanced": {
+      "images": {
+        "small": "skills/magicFaderSmallAdvanced",
+        "medium": "skills/magicFaderMediumAdvanced",
+        "large": "skills/magicFaderLargeAdvanced",
+        "scenarioBonus": "skills/magicFaderBonusAdvanced"
+      },
+      "description": "{Advanced Magic Fader}\n\nAt the start of battle, blocks enemy hero spells of level 4–5. Dispel removes the effect for the rest of the battle.",
+      "effects": {
+        "blockCast": {
+          "subtype": "spell.blockAdv"
+        }
+      }
+    },
+    "expert": {
+      "images": {
+        "small": "skills/magicFaderSmallExpert",
+        "medium": "skills/magicFaderMediumExpert",
+        "large": "skills/magicFaderLargeExpert",
+        "scenarioBonus": "skills/magicFaderBonusExpert"
+      },
+      "description": "{Expert Magic Fader}\n\nAt the start of battle, blocks enemy hero spells of level 3–5. Dispel removes the effect for the rest of the battle.",
+      "effects": {
+        "blockCast": {
+          "subtype": "spell.blockExp"
+        }
+      }
+    }
+  }
 }

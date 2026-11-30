@@ -1,0 +1,224 @@
+{
+  "immortal-cultivation-heroes.l-skills:skBjds": {
+    "base": {
+      "effects": {
+        "nspOverlap_anatomy_1": {
+          "type": "DOUBLE_DAMAGE_CHANCE",
+          "valueType": "ADDITIVE_VALUE",
+          "limiters": [
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "DOUBLE_DAMAGE_CHANCE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "new-skills-pack.anatomy:anatomy",
+              "bonusMinValue": 5,
+              "bonusMaxValue": 9
+            }
+          ]
+        },
+        "nspOverlap_anatomy_2": {
+          "type": "DOUBLE_DAMAGE_CHANCE",
+          "valueType": "ADDITIVE_VALUE",
+          "limiters": [
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "DOUBLE_DAMAGE_CHANCE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "new-skills-pack.anatomy:anatomy",
+              "bonusMinValue": 10,
+              "bonusMaxValue": 14
+            }
+          ]
+        },
+        "nspOverlap_anatomy_3": {
+          "type": "DOUBLE_DAMAGE_CHANCE",
+          "valueType": "ADDITIVE_VALUE",
+          "limiters": [
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "DOUBLE_DAMAGE_CHANCE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "new-skills-pack.anatomy:anatomy",
+              "bonusMinValue": 15
+            }
+          ]
+        },
+        "nspOverlap_impact_1": {
+          "type": "ENEMY_DEFENCE_REDUCTION",
+          "valueType": "ADDITIVE_VALUE",
+          "limiters": [
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "ENEMY_DEFENCE_REDUCTION",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "new-skills-pack.impact:impact",
+              "bonusMinValue": 3,
+              "bonusMaxValue": 5
+            }
+          ]
+        },
+        "nspOverlap_impact_2": {
+          "type": "ENEMY_DEFENCE_REDUCTION",
+          "valueType": "ADDITIVE_VALUE",
+          "limiters": [
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "ENEMY_DEFENCE_REDUCTION",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "new-skills-pack.impact:impact",
+              "bonusMinValue": 6,
+              "bonusMaxValue": 8
+            }
+          ]
+        },
+        "nspOverlap_impact_3": {
+          "type": "ENEMY_DEFENCE_REDUCTION",
+          "valueType": "ADDITIVE_VALUE",
+          "limiters": [
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "ENEMY_DEFENCE_REDUCTION",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "new-skills-pack.impact:impact",
+              "bonusMinValue": 9
+            }
+          ]
+        },
+        "nspOverlap_nimbleness_1": {
+          "type": "ENEMY_ATTACK_REDUCTION",
+          "valueType": "ADDITIVE_VALUE",
+          "limiters": [
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "ENEMY_ATTACK_REDUCTION",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "new-skills-pack.nimbleness:nimbleness",
+              "bonusMinValue": 4,
+              "bonusMaxValue": 7
+            }
+          ]
+        },
+        "nspOverlap_nimbleness_2": {
+          "type": "ENEMY_ATTACK_REDUCTION",
+          "valueType": "ADDITIVE_VALUE",
+          "limiters": [
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "ENEMY_ATTACK_REDUCTION",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "new-skills-pack.nimbleness:nimbleness",
+              "bonusMinValue": 8,
+              "bonusMaxValue": 11
+            }
+          ]
+        },
+        "nspOverlap_nimbleness_3": {
+          "type": "ENEMY_ATTACK_REDUCTION",
+          "valueType": "ADDITIVE_VALUE",
+          "limiters": [
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "ENEMY_ATTACK_REDUCTION",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "new-skills-pack.nimbleness:nimbleness",
+              "bonusMinValue": 12
+            }
+          ]
+        }
+      }
+    },
+    "basic": {
+      "effects": {
+        "nspOverlap_anatomy_1": {
+          "val": 0
+        },
+        "nspOverlap_anatomy_2": {
+          "val": 0
+        },
+        "nspOverlap_anatomy_3": {
+          "val": 0
+        },
+        "nspOverlap_impact_1": {
+          "val": 0
+        },
+        "nspOverlap_impact_2": {
+          "val": 0
+        },
+        "nspOverlap_impact_3": {
+          "val": 0
+        },
+        "nspOverlap_nimbleness_1": {
+          "val": -2
+        },
+        "nspOverlap_nimbleness_2": {
+          "val": -4
+        },
+        "nspOverlap_nimbleness_3": {
+          "val": -6
+        }
+      }
+    },
+    "advanced": {
+      "effects": {
+        "nspOverlap_anatomy_1": {
+          "val": 0
+        },
+        "nspOverlap_anatomy_2": {
+          "val": 0
+        },
+        "nspOverlap_anatomy_3": {
+          "val": 0
+        },
+        "nspOverlap_impact_1": {
+          "val": -1
+        },
+        "nspOverlap_impact_2": {
+          "val": -3
+        },
+        "nspOverlap_impact_3": {
+          "val": -4
+        },
+        "nspOverlap_nimbleness_1": {
+          "val": -2
+        },
+        "nspOverlap_nimbleness_2": {
+          "val": -4
+        },
+        "nspOverlap_nimbleness_3": {
+          "val": -6
+        }
+      }
+    },
+    "expert": {
+      "effects": {
+        "nspOverlap_anatomy_1": {
+          "val": -2
+        },
+        "nspOverlap_anatomy_2": {
+          "val": -5
+        },
+        "nspOverlap_anatomy_3": {
+          "val": -7
+        },
+        "nspOverlap_impact_1": {
+          "val": -1
+        },
+        "nspOverlap_impact_2": {
+          "val": -3
+        },
+        "nspOverlap_impact_3": {
+          "val": -4
+        },
+        "nspOverlap_nimbleness_1": {
+          "val": -2
+        },
+        "nspOverlap_nimbleness_2": {
+          "val": -4
+        },
+        "nspOverlap_nimbleness_3": {
+          "val": -6
+        }
+      }
+    }
+  }
+}

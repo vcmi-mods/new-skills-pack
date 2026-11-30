@@ -1,39 +1,39 @@
 {
-	"name" : "Impact",
-	"description" : "The incredible speed and strength of your units' attacks reduces enemy defense:<br>•&nbsp;Reduction: <b>5% / 10% / 15%</b> based on skill level<br>•&nbsp;Random learning of this skill is extremely rare<br><br>•&nbsp;Adds new heroes specializing in Impact:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Bjorn</b> for Castle<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Tharag</b> for Stronghold",
-	"author" : "FallainBlack",
-	"version" : "1.0.0",
-	"modType" : "Skills",
-	"contact" : "https://discord.gg/PDXDf8P8",
-	"changelog" : {
-		"1.0.0" : [
-			"Initial release"
-		]
-	},
-
-	"skills" : [
-		"config/skills/impact.json"
-	],
-
-	"heroes" : [
-		"config/heroes/nspbjorn.json",
-		"config/heroes/nsptharag.json"
-	],
-
-	"chinese" : {
-		"name" : "冲击术",
-		"description" : "利用你的单位难以置信的出手速度和力量削弱敌人防御：<br>•&nbsp;降低：<b>5% / 10% / 15%</b>基于技能等级<br>•&nbsp;随机学会此技能的几率极低<br><br>•&nbsp;新增特长冲击术的英雄：<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>比约恩</b>城堡阵营<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>萨拉格</b>据点阵营"
-	},
-	"czech" : {
-		"name" : "Údernost",
-		"description" : "Nečekaná rychlost a síla útoků tvých jednotek snižuje obranu nepřátel o:<br>•&nbsp;<b>5% / 10% / 15%</b> dle úrovně dovednosti<br>•&nbsp;Náhodné naučení této dovednosti je velmi vzácné<br><br>•&nbsp;Přidává nové hrdiny se specializací na údernost:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Bjorn</b> pro Hrad<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Tharag</b> pro Pevnost"
-	},
-	"polish" : {
-		"name" : "Uderzenie",
-		"description" : "Bezprecedensowa szybkość i siła ataków twoich jednostek obniża obronę wrogów:<br>•&nbsp;Zmniejszenie obrony: <b>5% / 10% / 15%</b> w zależności od poziomu umiejętności<br>•&nbsp;Losowe nauczenie się tej umiejętności jest bardzo rzadkie<br><br>•&nbsp;Dodaje nowych bohaterów ze specjalizacją w Uderzeniu:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Bjorn</b> dla Zamku<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Tharag</b> dla Twierdzy"
-	},
-	"russian" : {
-		"name" : "Натиск",
-		"description" : "Беспрецедентная скорость и мощь ударов ваших юнитов снижает защиту врагов:<br>•&nbsp;Снижение защиты: <b>5% / 10% / 15%</b> в зависимости от уровня навыка<br>•&nbsp;Случайное изучение этого навыка крайне маловероятно<br><br>•&nbsp;Добавляет новых героев со специализацией в Натиске:<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Бьорн</b> для Замка<br>&nbsp;&nbsp;&nbsp;&nbsp;• <b>Тараг</b> для Крепости"
-	}
+  "name": "Impact",
+  "description": "<b>Basic</b>: Your creatures reduce enemy Defense by 3% when attacking.<br><b>Advanced</b>: Your creatures reduce enemy Defense by 6% when attacking.<br><b>Expert</b>: Your creatures reduce enemy Defense by 9% when attacking.<br><br>Bjorn, Tharag",
+  "author": "FallainBlack",
+  "version": "1.0.0",
+  "modType": "Skills",
+  "contact": "https://discord.gg/PDXDf8P8",
+  "changelog": {
+    "1.0.0": [
+      "Initial release"
+    ]
+  },
+  "skills": [
+    "config/skills/impact.json"
+  ],
+  "heroes": [
+    "config/heroes/nspbjorn.json",
+    "config/heroes/nsptharag.json"
+  ],
+  "chinese": {
+    "name": "冲击术",
+    "description": "<b>初级</b>: 你的部队攻击时降低敌方防御力3%。<br><b>中级</b>: 你的部队攻击时降低敌方防御力6%。<br><b>高级</b>: 你的部队攻击时降低敌方防御力9%。<br><br>Bjorn, Tharag"
+  },
+  "czech": {
+    "name": "Údernost",
+    "description": "<b>Základní</b>: Tvé jednotky při útoku snižují obranu nepřítele o 3%.<br><b>Pokročilá</b>: Tvé jednotky při útoku snižují obranu nepřítele o 6%.<br><b>Expertní</b>: Tvé jednotky při útoku snižují obranu nepřítele o 9%.<br><br>Bjorn, Tharag"
+  },
+  "polish": {
+    "name": "Uderzenie",
+    "description": "<b>Podstawowy</b>: Twoje jednostki podczas ataku obniżają obronę wroga o 3%.<br><b>Zaawansowany</b>: Twoje jednostki podczas ataku obniżają obronę wroga o 6%.<br><b>Mistrzowski</b>: Twoje jednostki podczas ataku obniżają obronę wroga o 9%.<br><br>Bjorn, Tharag"
+  },
+  "russian": {
+    "name": "Натиск",
+    "description": "<b>Базовый</b>: При атаке ваши существа снижают защиту противника на 3%.<br><b>Продвинутый</b>: При атаке ваши существа снижают защиту противника на 6%.<br><b>Экспертный</b>: При атаке ваши существа снижают защиту противника на 9%.<br><br>Bjorn, Tharag"
+  },
+  "compatibility": {
+    "min": "1.8.0"
+  }
 }

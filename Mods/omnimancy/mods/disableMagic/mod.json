@@ -1,32 +1,45 @@
 {
-	"name" : "Disable individual magic skill",
-	"description" : "Disable Magic of Fire, Water, Wind and Ground",
-	"author" : "",
-	"version" : "1.0.0",
-	"contact" : "",
-	"modType" : "Compatibility",
-	"compatibility" : {
-		"min" : "1.7.0"
-	},
-	"changelog" : {
-		"1.0.0" : [
-			"Initial release"
-		]
-	},
-	"skills" : [
-		"config/disableMagic/skills.json"
-	],
-	"heroes" : [
-		"config/disableMagic/heroes.json"
-	],
-	"objects" : [
-		"config/disableMagic/objects.json"
-	],
-	"factions" : [
-		"config/disableMagic/buildings.json"
-	],
-	"chinese" : {
-		"name" : "禁用单一魔法技能",
-		"description" : "禁用火系，水系，气系和土系魔法"
-	}
+  "name": "Replace classic magic schools",
+  "description": "Optional: disables the four classic magic schools as learnable skills and adjusts selected heroes, map objects and the Conflux University.",
+  "author": "",
+  "version": "1.0.0",
+  "contact": "",
+  "modType": "Skills",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "changelog": {
+    "1.0.0": [
+      "Initial release"
+    ]
+  },
+  "skills": [
+    "config/disableMagic/skills.json"
+  ],
+  "heroes": [
+    "config/disableMagic/heroes.json"
+  ],
+  "objects": [
+    "config/disableMagic/objects.json"
+  ],
+  "factions": [
+    "config/disableMagic/buildings.json"
+  ],
+  "chinese": {
+    "name": "替换经典魔法技能",
+    "description": "可选：禁止学习四种经典魔法技能，并调整部分英雄、地图物件和元素城大学。"
+  },
+  "polish": {
+    "name": "Zastąp klasyczne szkoły magii",
+    "description": "Opcjonalnie wyłącza możliwość uczenia się czterech klasycznych szkół magii oraz dostosowuje wybranych bohaterów, obiekty mapy i Uniwersytet w Conflux."
+  },
+  "keepDisabled": true,
+  "czech": {
+    "name": "Nahradit klasické školy magie",
+    "description": "Volitelně znemožní učení čtyř klasických škol magie a upraví vybrané hrdiny, objekty mapy a univerzitu Soutoku."
+  },
+  "russian": {
+    "name": "Заменить классические школы магии",
+    "description": "По желанию отключает изучение четырёх классических школ магии и изменяет отдельных героев, объекты карты и университет Сопряжения."
+  }
 }

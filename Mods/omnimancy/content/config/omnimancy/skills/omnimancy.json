@@ -1,61 +1,910 @@
 {
-	"omnimancy" : {
-		"name" : "Omnimancy",
-		"gainChance" : {
-			"might" : 4,
-			"magic" : 6
-		},
-		"specialty" : [], // generic specialty not applicable
-		"tags" : {
-			"spellSchool" : true
-		},
-		"basic" : {
-			"images" : {
-				"small" : "omnimancy/skills/omnimancyBasicSmall",
-				"medium" : "omnimancy/skills/omnimancyBasicMedium",
-				"large" : "omnimancy/skills/omnimancyBasicLarge",
-				"scenarioBonus" : "omnimancy/skills/omnimancyBasicBonus"
-			},
-			"description" : "{Basic Omnimancy}\n\nAllows your hero to cast spells from all elemental schools at reduced cost.",
-			"effects" : {
-				"magicSchoolSkill" : {
-					"type" : "MAGIC_SCHOOL_SKILL",
-					"subtype" : "any",
-					"val" : 1
-				}
-			}
-		},
-		"advanced" : {
-			"images" : {
-				"small" : "omnimancy/skills/omnimancyAdvSmall",
-				"medium" : "omnimancy/skills/omnimancyAdvMedium",
-				"large" : "omnimancy/skills/omnimancyAdvLarge",
-				"scenarioBonus" : "omnimancy/skills/omnimancyAdvBonus"
-			},
-			"description" : "{Advanced Omnimancy}\n\nAllows your hero to cast spells from all elemental schools at reduced cost and increased effectiveness.",
-			"effects" : {
-				"magicSchoolSkill" : {
-					"type" : "MAGIC_SCHOOL_SKILL",
-					"subtype" : "any",
-					"val" : 2
-				}
-			}
-		},
-		"expert" : {
-			"images" : {
-				"small" : "omnimancy/skills/omnimancyExpSmall",
-				"medium" : "omnimancy/skills/omnimancyExpMedium",
-				"large" : "omnimancy/skills/omnimancyExpLarge",
-				"scenarioBonus" : "omnimancy/skills/omnimancyExpBonus"
-			},
-			"description" : "{Expert Omnimancy}\n\nAllows your hero to cast spells from all elemental schools at reduced cost and maximum effectiveness.",
-			"effects" : {
-				"magicSchoolSkill" : {
-					"type" : "MAGIC_SCHOOL_SKILL",
-					"subtype" : "any",
-					"val" : 3
-				}
-			}
-		}
-	}
+  "omnimancy": {
+    "name": "Omnimancy",
+    "gainChance": {
+      "might": 4,
+      "magic": 6
+    },
+    "specialty": [],
+    "tags": {
+      "spellSchool": true
+    },
+    "basic": {
+      "images": {
+        "small": "omnimancy/skills/omnimancyBasicSmall",
+        "medium": "omnimancy/skills/omnimancyBasicMedium",
+        "large": "omnimancy/skills/omnimancyBasicLarge",
+        "scenarioBonus": "omnimancy/skills/omnimancyBasicBonus"
+      },
+      "description": "{Basic Omnimancy}\n\nGrants mastery of Air, Earth, Fire and Water Magic. Effective mastery equals the lower of the Omnimancy level and the number of learned supporting skills: Wisdom, Scholar and Intelligence (at any level). At this level, mastery is capped at Basic.",
+      "effects": {
+        "mastery1_air": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:air",
+          "val": 1,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery1_earth": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:earth",
+          "val": 1,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery1_fire": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:fire",
+          "val": 1,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery1_water": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:water",
+          "val": 1,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        }
+      }
+    },
+    "advanced": {
+      "images": {
+        "small": "omnimancy/skills/omnimancyAdvSmall",
+        "medium": "omnimancy/skills/omnimancyAdvMedium",
+        "large": "omnimancy/skills/omnimancyAdvLarge",
+        "scenarioBonus": "omnimancy/skills/omnimancyAdvBonus"
+      },
+      "description": "{Advanced Omnimancy}\n\nGrants mastery of Air, Earth, Fire and Water Magic. Effective mastery equals the lower of the Omnimancy level and the number of learned supporting skills: Wisdom, Scholar and Intelligence (at any level). At this level, mastery is capped at Advanced.",
+      "effects": {
+        "mastery1_air": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:air",
+          "val": 1,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery1_earth": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:earth",
+          "val": 1,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery1_fire": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:fire",
+          "val": 1,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery1_water": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:water",
+          "val": 1,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery2_air": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:air",
+          "val": 2,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ]
+          ]
+        },
+        "mastery2_earth": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:earth",
+          "val": 2,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ]
+          ]
+        },
+        "mastery2_fire": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:fire",
+          "val": 2,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ]
+          ]
+        },
+        "mastery2_water": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:water",
+          "val": 2,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    "expert": {
+      "images": {
+        "small": "omnimancy/skills/omnimancyExpSmall",
+        "medium": "omnimancy/skills/omnimancyExpMedium",
+        "large": "omnimancy/skills/omnimancyExpLarge",
+        "scenarioBonus": "omnimancy/skills/omnimancyExpBonus"
+      },
+      "description": "{Expert Omnimancy}\n\nGrants mastery of Air, Earth, Fire and Water Magic. Effective mastery equals the lower of the Omnimancy level and the number of learned supporting skills: Wisdom, Scholar and Intelligence (at any level). At this level, mastery is capped at Expert.",
+      "effects": {
+        "mastery1_air": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:air",
+          "val": 1,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery1_earth": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:earth",
+          "val": 1,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery1_fire": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:fire",
+          "val": 1,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery1_water": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:water",
+          "val": 1,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery2_air": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:air",
+          "val": 2,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ]
+          ]
+        },
+        "mastery2_earth": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:earth",
+          "val": 2,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ]
+          ]
+        },
+        "mastery2_fire": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:fire",
+          "val": 2,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ]
+          ]
+        },
+        "mastery2_water": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:water",
+          "val": 2,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "anyOf",
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:wisdom"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ],
+            [
+              "allOf",
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:scholar"
+              },
+              {
+                "type": "HAS_ANOTHER_BONUS_LIMITER",
+                "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+                "bonusSourceType": "SECONDARY_SKILL",
+                "bonusSourceID": "core:intelligence"
+              }
+            ]
+          ]
+        },
+        "mastery3_air": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:air",
+          "val": 3,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "allOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery3_earth": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:earth",
+          "val": 3,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "allOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery3_fire": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:fire",
+          "val": 3,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "allOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        },
+        "mastery3_water": {
+          "type": "MAGIC_SCHOOL_SKILL",
+          "subtype": "core:water",
+          "val": 3,
+          "valueType": "INDEPENDENT_MAX",
+          "limiters": [
+            "allOf",
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:wisdom"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "LEARN_MEETING_SPELL_LIMIT",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:scholar"
+            },
+            {
+              "type": "HAS_ANOTHER_BONUS_LIMITER",
+              "bonusType": "MANA_PER_KNOWLEDGE_PERCENTAGE",
+              "bonusSourceType": "SECONDARY_SKILL",
+              "bonusSourceID": "core:intelligence"
+            }
+          ]
+        }
+      }
+    }
+  }
 }
