@@ -40,7 +40,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:fire",
 					"val" : 3,
-					"valueType" : "INDEPENDENT_MAX"
+					"valueType" : "AT_LEAST"
 				}
 			}
 		}

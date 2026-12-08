@@ -14,7 +14,7 @@
 					"type" : "new-skills-pack.fury:FURY_KILL_PERCENT"
 				},
 				"trigger" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "furyCasualties",
 					"val" : 0
 				}

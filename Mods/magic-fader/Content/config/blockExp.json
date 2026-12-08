@@ -47,7 +47,7 @@
 							"magicBlock" : {
 								"type" : "BLOCK_MAGIC_ABOVE",
 								"val" : 2,
-								"valueType" : "INDEPENDENT_MIN",
+								"valueType" : "AT_MOST",
 								"propagator" : "HERO",
 								"duration" : "ONE_BATTLE"
 							}

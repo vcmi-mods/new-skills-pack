@@ -1,6 +1,6 @@
 {
 	"furyCasualties" : {
-		"implements" : "combatEvent",
+		"implements" : "battleEvent",
 		"script" : "newskills/fury",
 		"patches" : [],
 		"priority" : 400,

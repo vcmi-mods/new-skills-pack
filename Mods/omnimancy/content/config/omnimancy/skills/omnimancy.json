@@ -22,7 +22,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:air",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						{
@@ -49,7 +49,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:earth",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						{
@@ -76,7 +76,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:fire",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						{
@@ -103,7 +103,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:water",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						{
@@ -141,7 +141,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:air",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						{
@@ -168,7 +168,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:earth",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						{
@@ -195,7 +195,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:fire",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						{
@@ -222,7 +222,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:water",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						{
@@ -249,7 +249,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:air",
 					"val" : 2,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						[
@@ -303,7 +303,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:earth",
 					"val" : 2,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						[
@@ -357,7 +357,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:fire",
 					"val" : 2,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						[
@@ -411,7 +411,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:water",
 					"val" : 2,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						[
@@ -476,7 +476,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:air",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						{
@@ -503,7 +503,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:earth",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						{
@@ -530,7 +530,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:fire",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						{
@@ -557,7 +557,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:water",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						{
@@ -584,7 +584,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:air",
 					"val" : 2,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						[
@@ -638,7 +638,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:earth",
 					"val" : 2,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						[
@@ -692,7 +692,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:fire",
 					"val" : 2,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						[
@@ -746,7 +746,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:water",
 					"val" : 2,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"anyOf",
 						[
@@ -800,7 +800,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:air",
 					"val" : 3,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"allOf",
 						{
@@ -827,7 +827,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:earth",
 					"val" : 3,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"allOf",
 						{
@@ -854,7 +854,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:fire",
 					"val" : 3,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"allOf",
 						{
@@ -881,7 +881,7 @@
 					"type" : "MAGIC_SCHOOL_SKILL",
 					"subtype" : "core:water",
 					"val" : 3,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						"allOf",
 						{
