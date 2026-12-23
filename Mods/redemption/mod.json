@@ -1,0 +1,25 @@
+{
+	"name" : "Redemption",
+	"description" : "Necromancers raise the dead as slaves. Angels ask first.<br><br>If an Angel or Archangel survives a won battle, some of the fallen enemies join the hero:<br><b>Basic</b>: up to 5%, as Pikemen.<br><b>Advanced</b>: up to 10%, as Swordsmen.<br><b>Expert</b>: up to 12%, as Swordsmen, or as Angels if an Archangel survives.<br><br>Offered only to Knights and Clerics.",
+	"author" : "Marko",
+	"version" : "1.1.1",
+	"modType" : "Skills",
+	"contact" : "https://github.com/krstivoja/helmet-oath",
+	"changelog" : {
+		"1.1.1" : [
+			"Added to New Skills Pack"
+		]
+	},
+	"skills" : [
+		"config/skills/redemption.json"
+	],
+	"creatures" : [
+		"config/creatures/angels.json"
+	],
+	"conflicts" : [
+		"helmet-oath"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	}
+}

@@ -1,7 +1,7 @@
 {
 	"name" : "New Skills Pack",
-	"description" : "Adds seven secondary skills and eight specialists. Includes optional balance and compatibility submods.<br><br><b>Anatomy</b> • <b>Fury</b> • <b>Impact</b> • <b>Magic Fader</b> • <b>Nimbleness</b> • <b>Omnimancy</b> • <b>Trap Master</b>",
-	"author" : "FallainBlack (Fury, Anatomy, Impact, Nimbleness), avatar (Magic fader)",
+	"description" : "Adds eight secondary skills and eight specialists. Includes optional balance and compatibility submods.<br><br><b>Anatomy</b> • <b>Fury</b> • <b>Impact</b> • <b>Magic Fader</b> • <b>Nimbleness</b> • <b>Omnimancy</b> • <b>Redemption</b> • <b>Trap Master</b>",
+	"author" : "FallainBlack (Fury, Anatomy, Impact, Nimbleness), avatar (Magic fader), Marko (Redemption)",
 	"version" : "1.1.0",
 	"modType" : "Skills",
 	"contact" : "https://discord.gg/PDXDf8P8",
