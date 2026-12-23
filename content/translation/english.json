@@ -61,6 +61,8 @@
 	"mod.omnimancy.disablemagic.description" : "Optional: disables the four classic magic schools as learnable skills and adjusts selected heroes, map objects and the Conflux University.",
 	"mod.omnimancy.disablemagic.name" : "Replace classic magic schools",
 	"mod.omnimancy.name" : "Omnimancy",
+	"mod.redemption.description" : "Necromancers raise the dead as slaves. Angels ask first.<br><br>If an Angel or Archangel survives a won battle, some of the fallen enemies join the hero:<br><b>Basic</b>: up to 5%, as Pikemen.<br><b>Advanced</b>: up to 10%, as Swordsmen.<br><b>Expert</b>: up to 12%, as Swordsmen, or as Angels if an Archangel survives.<br><br>Offered only to Knights and Clerics.",
+	"mod.redemption.name" : "Redemption",
 	"mod.trapmaster.description" : "<b>Basic</b>: At the start of battle, places up to 4 hidden Spike Pits, with spell power 2. Spike Pits deal damage; Quick Traps also stop movement.<br><b>Advanced</b>: At the start of battle, places up to 6 hidden Spike Pits and 3 hidden Quick Traps, with spell power 5. Spike Pits deal damage; Quick Traps also stop movement.<br><b>Expert</b>: At the start of battle, places up to 8 hidden Spike Pits and 4 hidden Quick Traps, with spell power 10. Spike Pits deal damage; Quick Traps also stop movement.",
 	"mod.trapmaster.name" : "Trapmaster",
 	"new-skills-pack.fury.log.extraCasualties" : "Fury (%s): %d additional casualties.",
@@ -114,7 +116,5 @@
 	"spell.new-skills-pack.trapmaster.quicktrap.name" : "Quick Trap",
 	"spell.new-skills-pack.trapmaster.spikePit.name" : "Spike Pit",
 	"spell.new-skills-pack.trapmaster.spiketrigger.name" : "Spike Pit",
-	"spell.new-skills-pack.trapmaster.traptrigger.name" : "Quick Trap",
-	"mod.redemption.name" : "Redemption",
-	"mod.redemption.description" : "Necromancers raise the dead as slaves. Angels ask first.<br><br>If an Angel or Archangel survives a won battle, some of the fallen enemies join the hero:<br><b>Basic</b>: up to 5%, as Pikemen.<br><b>Advanced</b>: up to 10%, as Swordsmen.<br><b>Expert</b>: up to 12%, as Swordsmen, or as Angels if an Archangel survives.<br><br>Offered only to Knights and Clerics."
+	"spell.new-skills-pack.trapmaster.traptrigger.name" : "Quick Trap"
 }
