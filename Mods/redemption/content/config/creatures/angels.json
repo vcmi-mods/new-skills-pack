@@ -10,13 +10,15 @@
 				"val" : 0,
 				"propagator" : "HERO",
 				"hidden" : true,
-				"limiters" : [ {
-					"type" : "HAS_ANOTHER_BONUS_LIMITER",
-					"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
-					"bonusSourceType" : "SECONDARY_SKILL",
-					"bonusSourceID" : "new-skills-pack.redemption:redemption",
-					"bonusMinValue" : 5
-				} ]
+				"limiters" : [
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
+						"bonusSourceType" : "SECONDARY_SKILL",
+						"bonusSourceID" : "new-skills-pack.redemption:redemption",
+						"bonusMinValue" : 5
+					}
+				]
 			},
 			"redemptionSwordsman" : {
 				"type" : "IMPROVED_NECROMANCY",
@@ -24,13 +26,15 @@
 				"val" : 0,
 				"propagator" : "HERO",
 				"hidden" : true,
-				"limiters" : [ {
-					"type" : "HAS_ANOTHER_BONUS_LIMITER",
-					"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
-					"bonusSourceType" : "SECONDARY_SKILL",
-					"bonusSourceID" : "new-skills-pack.redemption:redemption",
-					"bonusMinValue" : 10
-				} ]
+				"limiters" : [
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
+						"bonusSourceType" : "SECONDARY_SKILL",
+						"bonusSourceID" : "new-skills-pack.redemption:redemption",
+						"bonusMinValue" : 10
+					}
+				]
 			}
 		}
 	},
@@ -42,13 +46,15 @@
 				"val" : 0,
 				"propagator" : "HERO",
 				"hidden" : true,
-				"limiters" : [ {
-					"type" : "HAS_ANOTHER_BONUS_LIMITER",
-					"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
-					"bonusSourceType" : "SECONDARY_SKILL",
-					"bonusSourceID" : "new-skills-pack.redemption:redemption",
-					"bonusMinValue" : 5
-				} ]
+				"limiters" : [
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
+						"bonusSourceType" : "SECONDARY_SKILL",
+						"bonusSourceID" : "new-skills-pack.redemption:redemption",
+						"bonusMinValue" : 5
+					}
+				]
 			},
 			"redemptionSwordsman" : {
 				"type" : "IMPROVED_NECROMANCY",
@@ -56,13 +62,15 @@
 				"val" : 0,
 				"propagator" : "HERO",
 				"hidden" : true,
-				"limiters" : [ {
-					"type" : "HAS_ANOTHER_BONUS_LIMITER",
-					"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
-					"bonusSourceType" : "SECONDARY_SKILL",
-					"bonusSourceID" : "new-skills-pack.redemption:redemption",
-					"bonusMinValue" : 10
-				} ]
+				"limiters" : [
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
+						"bonusSourceType" : "SECONDARY_SKILL",
+						"bonusSourceID" : "new-skills-pack.redemption:redemption",
+						"bonusMinValue" : 10
+					}
+				]
 			},
 			"redemptionAngel" : {
 				"type" : "IMPROVED_NECROMANCY",
@@ -70,13 +78,15 @@
 				"val" : 0,
 				"propagator" : "HERO",
 				"hidden" : true,
-				"limiters" : [ {
-					"type" : "HAS_ANOTHER_BONUS_LIMITER",
-					"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
-					"bonusSourceType" : "SECONDARY_SKILL",
-					"bonusSourceID" : "new-skills-pack.redemption:redemption",
-					"bonusMinValue" : 12
-				} ]
+				"limiters" : [
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
+						"bonusSourceType" : "SECONDARY_SKILL",
+						"bonusSourceID" : "new-skills-pack.redemption:redemption",
+						"bonusMinValue" : 12
+					}
+				]
 			}
 		}
 	}

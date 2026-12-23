@@ -47,7 +47,7 @@
 	"mod.compat-tabistraps.name" : "Optional compatibility: Tabis trap protection",
 	"mod.compat-tge.description" : "Reduces overlapping bonuses from Impact and Enchant Weapons, and Nimbleness and Blade Bane. Disabled by default.",
 	"mod.compat-tge.name" : "Optional overlap balance: The Great Expansion",
-	"mod.description" : "Adds seven secondary skills and eight specialists. Includes optional balance and compatibility submods.<br><br><b>Anatomy</b> • <b>Fury</b> • <b>Impact</b> • <b>Magic Fader</b> • <b>Nimbleness</b> • <b>Omnimancy</b> • <b>Trap Master</b>",
+	"mod.description" : "Adds eight secondary skills and eight specialists. Includes optional balance and compatibility submods.<br><br><b>Anatomy</b> • <b>Fury</b> • <b>Impact</b> • <b>Magic Fader</b> • <b>Nimbleness</b> • <b>Omnimancy</b> • <b>Redemption</b> • <b>Trap Master</b>",
 	"mod.fury.description" : "<b>Basic</b>: After an attack, additional hostile creatures perish: 5% of the creatures killed by that attack, rounded down. Invincible targets are protected.<br><b>Advanced</b>: After an attack, additional hostile creatures perish: 8% of the creatures killed by that attack, rounded down. Invincible targets are protected.<br><b>Expert</b>: After an attack, additional hostile creatures perish: 12% of the creatures killed by that attack, rounded down. Invincible targets are protected.<br><br>Ex, Aldarion",
 	"mod.fury.name" : "Fury",
 	"mod.impact.description" : "<b>Basic</b>: Your creatures reduce enemy Defense by 3% when attacking.<br><b>Advanced</b>: Your creatures reduce enemy Defense by 6% when attacking.<br><b>Expert</b>: Your creatures reduce enemy Defense by 9% when attacking.<br><br>Bjorn, Tharag",
@@ -88,6 +88,10 @@
 	"skill.new-skills-pack.omnimancy.omnimancy.description.basic" : "{Basic Omnimancy}\n\nGrants mastery of Air, Earth, Fire and Water Magic. Effective mastery equals the lower of the Omnimancy level and the number of learned supporting skills: Wisdom, Scholar and Intelligence (at any level). At this level, mastery is capped at Basic.",
 	"skill.new-skills-pack.omnimancy.omnimancy.description.expert" : "{Expert Omnimancy}\n\nGrants mastery of Air, Earth, Fire and Water Magic. Effective mastery equals the lower of the Omnimancy level and the number of learned supporting skills: Wisdom, Scholar and Intelligence (at any level). At this level, mastery is capped at Expert.",
 	"skill.new-skills-pack.omnimancy.omnimancy.name" : "Omnimancy",
+	"skill.new-skills-pack.redemption.redemption.description.advanced" : "{Advanced Redemption}\n\nIf an Angel or Archangel survives the battle, up to 10% of the fallen enemies join you as Swordsmen. Enemies with less health than the unit they become count for less, but at least one always joins.",
+	"skill.new-skills-pack.redemption.redemption.description.basic" : "{Basic Redemption}\n\nIf an Angel or Archangel survives the battle, up to 5% of the fallen enemies join you as Pikemen. Enemies with less health than the unit they become count for less, but at least one always joins.",
+	"skill.new-skills-pack.redemption.redemption.description.expert" : "{Expert Redemption}\n\nIf an Angel survives the battle, up to 12% of the fallen enemies join you as Swordsmen. If an Archangel survives, they rise as Angels instead. Enemies with less health than the unit they become count for less, but at least one always joins.",
+	"skill.new-skills-pack.redemption.redemption.name" : "Redemption",
 	"skill.new-skills-pack.trapmaster.trapmaster.description.advanced" : "{Advanced Trap Master}\n\nAt the start of battle, places up to 6 hidden Spike Pits and 3 hidden Quick Traps, with spell power 5. Spike Pits deal damage; Quick Traps also stop movement.",
 	"skill.new-skills-pack.trapmaster.trapmaster.description.basic" : "{Basic Trap Master}\n\nAt the start of battle, places up to 4 hidden Spike Pits, with spell power 2. Spike Pits deal damage; Quick Traps also stop movement.",
 	"skill.new-skills-pack.trapmaster.trapmaster.description.expert" : "{Expert Trap Master}\n\nAt the start of battle, places up to 8 hidden Spike Pits and 4 hidden Quick Traps, with spell power 10. Spike Pits deal damage; Quick Traps also stop movement.",
@@ -110,5 +114,7 @@
 	"spell.new-skills-pack.trapmaster.quicktrap.name" : "Quick Trap",
 	"spell.new-skills-pack.trapmaster.spikePit.name" : "Spike Pit",
 	"spell.new-skills-pack.trapmaster.spiketrigger.name" : "Spike Pit",
-	"spell.new-skills-pack.trapmaster.traptrigger.name" : "Quick Trap"
+	"spell.new-skills-pack.trapmaster.traptrigger.name" : "Quick Trap",
+	"mod.redemption.name" : "Redemption",
+	"mod.redemption.description" : "Necromancers raise the dead as slaves. Angels ask first.<br><br>If an Angel or Archangel survives a won battle, some of the fallen enemies join the hero:<br><b>Basic</b>: up to 5%, as Pikemen.<br><b>Advanced</b>: up to 10%, as Swordsmen.<br><b>Expert</b>: up to 12%, as Swordsmen, or as Angels if an Archangel survives.<br><br>Offered only to Knights and Clerics."
 }
