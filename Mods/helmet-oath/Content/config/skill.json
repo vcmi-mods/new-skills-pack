@@ -1,0 +1,31 @@
+{
+	"redemption" : {
+		"name" : "Redemption",
+		"specialty" : [ "main" ],
+		// Only Castle heroes are normally offered this skill
+		"gainChance" : { "might" : 0, "magic" : 0, "knight" : 5, "cleric" : 7 },
+		"tags" : { "bannedForWitchHut" : true, "bannedForUniversity" : true },
+		"base" : {
+			"effects" : {
+				"main" : { "type" : "UNDEAD_RAISE_PERCENTAGE", "valueType" : "BASE_NUMBER" }
+			}
+		},
+		// "val" is the percentage raised. angels.json reads the same numbers,
+		// so if you change them here, change "bonusMinValue" there too.
+		"basic" : {
+			"description" : "{Basic Redemption}\n\nIf an Angel or Archangel survives the battle, up to 5% of the fallen enemies join you as Pikemen. Enemies with less health than the unit they become count for less, but at least one always joins.",
+			"images" : { "small" : "helmetoath/basic32.png", "medium" : "helmetoath/basic44.png", "large" : "helmetoath/basic82.png", "scenarioBonus" : "helmetoath/basic58.png" },
+			"effects" : { "main" : { "val" : 5 } }
+		},
+		"advanced" : {
+			"description" : "{Advanced Redemption}\n\nIf an Angel or Archangel survives the battle, up to 10% of the fallen enemies join you as Swordsmen. Enemies with less health than the unit they become count for less, but at least one always joins.",
+			"images" : { "small" : "helmetoath/advanced32.png", "medium" : "helmetoath/advanced44.png", "large" : "helmetoath/advanced82.png", "scenarioBonus" : "helmetoath/advanced58.png" },
+			"effects" : { "main" : { "val" : 10 } }
+		},
+		"expert" : {
+			"description" : "{Expert Redemption}\n\nIf an Angel survives the battle, up to 12% of the fallen enemies join you as Swordsmen. If an Archangel survives, they rise as Angels instead. Enemies with less health than the unit they become count for less, but at least one always joins.",
+			"images" : { "small" : "helmetoath/expert32.png", "medium" : "helmetoath/expert44.png", "large" : "helmetoath/expert82.png", "scenarioBonus" : "helmetoath/expert58.png" },
+			"effects" : { "main" : { "val" : 12 } }
+		}
+	}
+}

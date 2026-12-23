@@ -1,0 +1,83 @@
+// Each Angel tells its hero which unit the dead may become.
+// The limiter means it only works if that hero has Redemption at the right level.
+// The game picks the strongest unit that is allowed.
+{
+	"core:angel" : {
+		"abilities" : {
+			"redemptionPikeman" : {
+				"type" : "IMPROVED_NECROMANCY",
+				"subtype" : "pikeman",
+				"val" : 0,
+				"propagator" : "HERO",
+				"hidden" : true,
+				"limiters" : [ {
+					"type" : "HAS_ANOTHER_BONUS_LIMITER",
+					"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
+					"bonusSourceType" : "SECONDARY_SKILL",
+					"bonusSourceID" : "redemption",
+					"bonusMinValue" : 5
+				} ]
+			},
+			"redemptionSwordsman" : {
+				"type" : "IMPROVED_NECROMANCY",
+				"subtype" : "swordsman",
+				"val" : 0,
+				"propagator" : "HERO",
+				"hidden" : true,
+				"limiters" : [ {
+					"type" : "HAS_ANOTHER_BONUS_LIMITER",
+					"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
+					"bonusSourceType" : "SECONDARY_SKILL",
+					"bonusSourceID" : "redemption",
+					"bonusMinValue" : 10
+				} ]
+			}
+		}
+	},
+	"core:archangel" : {
+		"abilities" : {
+			"redemptionPikeman" : {
+				"type" : "IMPROVED_NECROMANCY",
+				"subtype" : "pikeman",
+				"val" : 0,
+				"propagator" : "HERO",
+				"hidden" : true,
+				"limiters" : [ {
+					"type" : "HAS_ANOTHER_BONUS_LIMITER",
+					"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
+					"bonusSourceType" : "SECONDARY_SKILL",
+					"bonusSourceID" : "redemption",
+					"bonusMinValue" : 5
+				} ]
+			},
+			"redemptionSwordsman" : {
+				"type" : "IMPROVED_NECROMANCY",
+				"subtype" : "swordsman",
+				"val" : 0,
+				"propagator" : "HERO",
+				"hidden" : true,
+				"limiters" : [ {
+					"type" : "HAS_ANOTHER_BONUS_LIMITER",
+					"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
+					"bonusSourceType" : "SECONDARY_SKILL",
+					"bonusSourceID" : "redemption",
+					"bonusMinValue" : 10
+				} ]
+			},
+			"redemptionAngel" : {
+				"type" : "IMPROVED_NECROMANCY",
+				"subtype" : "angel",
+				"val" : 0,
+				"propagator" : "HERO",
+				"hidden" : true,
+				"limiters" : [ {
+					"type" : "HAS_ANOTHER_BONUS_LIMITER",
+					"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
+					"bonusSourceType" : "SECONDARY_SKILL",
+					"bonusSourceID" : "redemption",
+					"bonusMinValue" : 12
+				} ]
+			}
+		}
+	}
+}

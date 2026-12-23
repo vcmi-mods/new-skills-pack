@@ -1,0 +1,11 @@
+{
+	"name" : "The Helmet Oath",
+	"description" : "Necromancers raise the dead as slaves. Angels ask first. New secondary skill for Castle heroes: with a surviving Angel in the army, fallen enemies who take the helmet and swear the oath join you as Pikemen, Swordsmen or even Angels.",
+	"author" : "Marko",
+	"version" : "1.1.1",
+	"modType" : "Skills",
+	"compatibility" : { "min" : "1.7.0" },
+	"changelog" : { "1.1.1" : [ "Expert Redemption raises up to 12% instead of 15%", "Skill icons have a leather background" ], "1.1.0" : [ "Expert Redemption with a surviving Archangel now raises Angels", "Skill texts now say how many enemies really join", "New painted skill icons" ], "1.0.0" : [ "Initial release" ] },
+	"skills" : [ "config/skill.json" ],
+	"creatures" : [ "config/angels.json" ]
+}
