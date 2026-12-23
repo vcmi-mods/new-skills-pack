@@ -2,10 +2,13 @@
 	"name" : "New Skills Pack",
 	"description" : "Adds eight secondary skills and eight specialists. Includes optional balance and compatibility submods.<br><br><b>Anatomy</b> • <b>Fury</b> • <b>Impact</b> • <b>Magic Fader</b> • <b>Nimbleness</b> • <b>Omnimancy</b> • <b>Redemption</b> • <b>Trap Master</b>",
 	"author" : "FallainBlack (Fury, Anatomy, Impact, Nimbleness), avatar (Magic fader), Marko (Redemption)",
-	"version" : "1.1.0",
+	"version" : "1.1.1",
 	"modType" : "Skills",
 	"contact" : "https://discord.gg/PDXDf8P8",
 	"changelog" : {
+		"1.1.1" : [
+			"Added Redemption skill by Marko"
+		],
 		"1.1.0" : [
 			"Balance review: Anatomy 5/10/15%, Fury 5/8/12%, Impact 3/6/9%, Nimbleness 4/8/12%; slower, skill-dependent hero specialties.",
 			"Academic Omnimancy: mastery of four classic schools requires Wisdom, Scholar and Intelligence; optional school replacement preserves Adrienne’s fire mastery.",
